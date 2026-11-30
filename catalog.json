@@ -1,6 +1,6 @@
 {
   "name": "Racklist VST catalog",
-  "generatedAt": "2026-11-28T11:19:44.076Z",
+  "generatedAt": "2026-11-30T16:52:55.753Z",
   "criteria": {
     "batchSize": 100,
     "studiorackUrl": "https://open-audio-stack.github.io/open-audio-stack-registry/index.json",
@@ -20,14 +20,14 @@
     ]
   },
   "counts": {
-    "total": 1002,
+    "total": 1005,
     "registry": 609,
-    "githubOnly": 309,
-    "both": 118,
-    "blog": 84,
-    "vst3": 778,
-    "clap": 232,
-    "lv2": 174
+    "githubOnly": 306,
+    "both": 117,
+    "blog": 90,
+    "vst3": 775,
+    "clap": 233,
+    "lv2": 175
   },
   "plugins": [
     {
@@ -59,7 +59,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/werman/noise-suppression-for-voice/noise-suppression-for-voice.jpg",
       "audio": null,
       "downloads": 407066,
-      "stars": 6998,
+      "stars": 7002,
       "forks": 311,
       "source": "both",
       "verified": true,
@@ -150,7 +150,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/asb2m10/dexed/dexed.jpg",
       "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/asb2m10/dexed/dexed.flac",
       "downloads": 417544,
-      "stars": 3693,
+      "stars": 3697,
       "forks": 323,
       "source": "both",
       "verified": true,
@@ -256,13 +256,13 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/damrsn/neuralnote/neuralnote.jpg",
       "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/damrsn/neuralnote/neuralnote.flac",
       "downloads": 0,
-      "stars": 3552,
-      "forks": 263,
+      "stars": 3566,
+      "forks": 266,
       "source": "both",
       "verified": true,
       "archived": false,
       "date": "2025-01-11T00:00:00.000Z",
-      "updated": "2026-11-07T17:31:08Z",
+      "updated": "2026-11-29T14:14:11Z",
       "language": "C++",
       "topics": [
         "audio",
@@ -339,13 +339,13 @@
       "image": null,
       "audio": null,
       "downloads": 0,
-      "stars": 1087,
+      "stars": 1095,
       "forks": 47,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-26T16:59:59Z",
+      "updated": "2026-11-30T14:21:08Z",
       "language": "C++",
       "topics": [
         "audio-effect",
@@ -386,7 +386,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/pierreguillot/camomile/camomile.jpg",
       "audio": null,
       "downloads": 8447,
-      "stars": 1000,
+      "stars": 1001,
       "forks": 69,
       "source": "both",
       "verified": true,
@@ -604,13 +604,13 @@
       "image": null,
       "audio": null,
       "downloads": 0,
-      "stars": 631,
+      "stars": 632,
       "forks": 44,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T00:45:42Z",
+      "updated": "2026-11-30T16:09:19Z",
       "language": "TypeScript",
       "topics": [
         "audio-plugin",
@@ -655,7 +655,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/vastdynamics/vaporizer2/vaporizer2.jpg",
       "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/vastdynamics/vaporizer2/vaporizer2.flac",
       "downloads": 17906,
-      "stars": 606,
+      "stars": 608,
       "forks": 41,
       "source": "both",
       "verified": true,
@@ -1041,13 +1041,13 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/tucktuckg00se/intersect/intersect.jpg",
       "audio": null,
       "downloads": 692,
-      "stars": 347,
-      "forks": 16,
+      "stars": 349,
+      "forks": 18,
       "source": "both",
       "verified": true,
       "archived": false,
       "date": "2026-07-14T04:09:23Z",
-      "updated": "2026-11-24T08:45:56Z",
+      "updated": "2026-11-30T13:02:51Z",
       "language": "C++",
       "topics": [
         "au-plugin",
@@ -1142,7 +1142,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/zamaudio/zam-plugins/zam-plugins.jpg",
       "audio": null,
       "downloads": 2154,
-      "stars": 327,
+      "stars": 326,
       "forks": 38,
       "source": "both",
       "verified": true,
@@ -1289,7 +1289,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/midilab/jc303/jc303.jpg",
       "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/midilab/jc303/jc303.flac",
       "downloads": 9892,
-      "stars": 317,
+      "stars": 318,
       "forks": 20,
       "source": "both",
       "verified": true,
@@ -1373,7 +1373,7 @@
       "audio": null,
       "downloads": 0,
       "stars": 276,
-      "forks": 14,
+      "forks": 15,
       "source": "github",
       "verified": false,
       "archived": false,
@@ -1419,7 +1419,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/wolf-plugins/wolf-shaper/wolf-shaper.jpg",
       "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/wolf-plugins/wolf-shaper/wolf-shaper.flac",
       "downloads": 10814,
-      "stars": 266,
+      "stars": 265,
       "forks": 23,
       "source": "both",
       "verified": true,
@@ -1530,7 +1530,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/zl-audio/zlcompressor/zlcompressor.jpg",
       "audio": null,
       "downloads": 12796,
-      "stars": 236,
+      "stars": 238,
       "forks": 13,
       "source": "both",
       "verified": true,
@@ -1723,7 +1723,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/kayrockscreenprinting/ultramaster-kr106/ultramaster-kr106.jpg",
       "audio": null,
       "downloads": 16505,
-      "stars": 206,
+      "stars": 205,
       "forks": 24,
       "source": "both",
       "verified": true,
@@ -2436,6 +2436,53 @@
       "mentions": []
     },
     {
+      "id": "volkankulkarni49/fabfilter-pro-l-2",
+      "name": "fabfilter-pro-l-2",
+      "author": "Volkankulkarni49",
+      "description": "FabFilter Pro L 2 - professional audio limiter plugin for true peak limiting, loudness metering and surround support on Windows 10/11",
+      "kind": "effect",
+      "license": "noassertion",
+      "tags": [],
+      "formats": [
+        "vst3"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/Volkankulkarni49/fabfilter-pro-l-2",
+      "repo": "volkankulkarni49/fabfilter-pro-l-2",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 141,
+      "forks": 0,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-28T17:16:03Z",
+      "language": "Rust",
+      "topics": [
+        "audio-mastering",
+        "brickwall-limiter",
+        "download-fabfilter-pro-l-2",
+        "fabfilter",
+        "fabfilter-2026",
+        "fabfilter-key",
+        "fabfilter-pro-l-2",
+        "fabfilter-pro-l-2-download",
+        "fabfilter-pro-l-2-free",
+        "fabfilter-pro-l-2-installer",
+        "fabfilter-pro-l-2-latest",
+        "fabfilter-pro-l-2-portable",
+        "fabfilter-pro-l-2-setup",
+        "fabfilter-pro-l-2-standalone",
+        "fabfilter-pro-l-2-windows",
+        "fabfilter-pro-q"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "sjoerdvankreel/firefly-synth",
       "name": "firefly-synth",
       "author": "sjoerdvankreel",
@@ -2454,7 +2501,7 @@
       "image": null,
       "audio": null,
       "downloads": 0,
-      "stars": 135,
+      "stars": 134,
       "forks": 5,
       "source": "github",
       "verified": false,
@@ -2625,6 +2672,54 @@
       "mentions": []
     },
     {
+      "id": "dimethoxy/plasma",
+      "name": "Plasma",
+      "author": "Dimethoxy",
+      "description": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
+      "kind": "effect",
+      "license": "agpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/Dimethoxy/Plasma",
+      "repo": "dimethoxy/plasma",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 119,
+      "forks": 1,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-06-12T15:01:24Z",
+      "language": "C++",
+      "topics": [
+        "arch-linux",
+        "audio",
+        "audio-effect",
+        "audio-processing",
+        "clip",
+        "clipper",
+        "distortion",
+        "hardcore",
+        "hardstyle",
+        "linux",
+        "linux-audio",
+        "macos",
+        "music-production",
+        "saturation",
+        "sound-design",
+        "uptempo"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "utokusa/os-251",
       "name": "OS-251",
       "author": "Utokusa",
@@ -2704,54 +2799,6 @@
           "type": "archive"
         }
       ],
-      "mentions": []
-    },
-    {
-      "id": "dimethoxy/plasma",
-      "name": "Plasma",
-      "author": "Dimethoxy",
-      "description": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
-      "kind": "effect",
-      "license": "agpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/Dimethoxy/Plasma",
-      "repo": "dimethoxy/plasma",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 117,
-      "forks": 1,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-06-12T15:01:24Z",
-      "language": "C++",
-      "topics": [
-        "arch-linux",
-        "audio",
-        "audio-effect",
-        "audio-processing",
-        "clip",
-        "clipper",
-        "distortion",
-        "hardcore",
-        "hardstyle",
-        "linux",
-        "linux-audio",
-        "macos",
-        "music-production",
-        "saturation",
-        "sound-design",
-        "uptempo"
-      ],
-      "files": [],
       "mentions": []
     },
     {
@@ -2906,7 +2953,7 @@
       "audio": null,
       "downloads": 17637,
       "stars": 103,
-      "forks": 21,
+      "forks": 20,
       "source": "both",
       "verified": true,
       "archived": true,
@@ -4170,7 +4217,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T05:16:05Z",
+      "updated": "2026-11-30T10:44:06Z",
       "language": "HTML",
       "topics": [
         "analog-synth",
@@ -4276,6 +4323,54 @@
           "type": "installer"
         }
       ],
+      "mentions": []
+    },
+    {
+      "id": "innermost47/grm-guitar-vst",
+      "name": "grm-guitar-vst",
+      "author": "innermost47",
+      "description": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar roll that writes notes string by string. JUCE, AGPL-3.0.",
+      "kind": "instrument",
+      "license": "agpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/innermost47/grm-guitar-vst",
+      "repo": "innermost47/grm-guitar-vst",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 68,
+      "forks": 5,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-29T10:46:39Z",
+      "language": "C++",
+      "topics": [
+        "acoustic-guitar",
+        "agpl",
+        "audio-plugin",
+        "cpp",
+        "dsp",
+        "free-software",
+        "grm",
+        "guitar",
+        "juce",
+        "modal-synthesis",
+        "music-production",
+        "physical-modeling",
+        "room-acoustics",
+        "standalone",
+        "sympathetic-resonance",
+        "synthesizer"
+      ],
+      "files": [],
       "mentions": []
     },
     {
@@ -4405,59 +4500,45 @@
       "mentions": []
     },
     {
-      "id": "innermost47/grm-guitar-vst",
-      "name": "grm-guitar-vst",
-      "author": "innermost47",
-      "description": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar roll that writes notes string by string. JUCE, AGPL-3.0.",
+      "id": "jbschooley/virtual-fm-1",
+      "name": "Virtual-FM-1",
+      "author": "jbschooley",
+      "description": "A software M-VAVE FM-1: FM synth app and VST3/AU plugin with two-way preset and pattern sync over the FM-1+VA firmware",
       "kind": "instrument",
-      "license": "agpl-3.0",
+      "license": "gpl-3.0",
       "tags": [],
       "formats": [
         "vst3",
-        "vst"
+        "au"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/innermost47/grm-guitar-vst",
-      "repo": "innermost47/grm-guitar-vst",
+      "url": "https://github.com/jbschooley/Virtual-FM-1",
+      "repo": "jbschooley/virtual-fm-1",
       "image": null,
       "audio": null,
       "downloads": 0,
       "stars": 63,
-      "forks": 5,
+      "forks": 9,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T23:34:20Z",
-      "language": "C++",
+      "updated": "2026-10-16T21:45:31Z",
+      "language": "C",
       "topics": [
-        "acoustic-guitar",
-        "agpl",
-        "audio-plugin",
-        "cpp",
-        "dsp",
-        "free-software",
-        "grm",
-        "guitar",
+        "audio-unit",
+        "dx7",
+        "fm-1",
+        "fm-synthesis",
         "juce",
-        "modal-synthesis",
-        "music-production",
-        "physical-modeling",
-        "room-acoustics",
-        "standalone",
-        "sympathetic-resonance",
-        "synthesizer"
+        "m-vave",
+        "midi",
+        "synthesizer",
+        "vst3"
       ],
       "files": [],
-      "mentions": [
-        {
-          "blog": "Bedroom Producers Blog",
-          "url": "https://bedroomproducersblog.com/2026/11/24/innermost47-grm-guitar/",
-          "date": "2026-11-24T13:47:38",
-          "title": "InnerMost47 releases GRM Guitar, a FREE physically modeled acoustic guitar for Windows and Linux"
-        }
-      ]
+      "mentions": []
     },
     {
       "id": "jurihock/stftpitchshiftplugin",
@@ -4606,47 +4687,6 @@
           "type": "archive"
         }
       ],
-      "mentions": []
-    },
-    {
-      "id": "jbschooley/virtual-fm-1",
-      "name": "Virtual-FM-1",
-      "author": "jbschooley",
-      "description": "A software M-VAVE FM-1: FM synth app and VST3/AU plugin with two-way preset and pattern sync over the FM-1+VA firmware",
-      "kind": "instrument",
-      "license": "gpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "au"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/jbschooley/Virtual-FM-1",
-      "repo": "jbschooley/virtual-fm-1",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 61,
-      "forks": 9,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-10-16T21:45:31Z",
-      "language": "C",
-      "topics": [
-        "audio-unit",
-        "dx7",
-        "fm-1",
-        "fm-synthesis",
-        "juce",
-        "m-vave",
-        "midi",
-        "synthesizer",
-        "vst3"
-      ],
-      "files": [],
       "mentions": []
     },
     {
@@ -4873,13 +4913,13 @@
       "image": null,
       "audio": null,
       "downloads": 0,
-      "stars": 57,
+      "stars": 58,
       "forks": 3,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-09-08T16:26:11Z",
+      "updated": "2026-11-29T21:23:05Z",
       "language": "C++",
       "topics": [
         "audio",
@@ -5276,7 +5316,7 @@
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/consint/pult-eq/pult-eq.jpg",
       "audio": null,
       "downloads": 0,
-      "stars": 51,
+      "stars": 52,
       "forks": 0,
       "source": "both",
       "verified": true,
@@ -5422,7 +5462,7 @@
       "verified": true,
       "archived": false,
       "date": "2026-05-05T21:05:45Z",
-      "updated": "2026-11-27T20:23:20Z",
+      "updated": "2026-11-28T20:34:07Z",
       "language": "C++",
       "topics": [
         "audio-plugin",
@@ -6231,6 +6271,64 @@
       "mentions": []
     },
     {
+      "id": "shuichi346/deepfilternet3-vst3",
+      "name": "DeepFilterNet3 VST3",
+      "author": "Shuichi",
+      "description": "Real-time and offline noise reduction plugin (VST3 and CLAP) for macOS that embeds the DeepFilterNet3 neural network, with attenuation limit and mix controls.",
+      "kind": "effect",
+      "license": "mit",
+      "tags": [
+        "Noise Reduction",
+        "Denoiser",
+        "Neural Network",
+        "DeepFilterNet"
+      ],
+      "formats": [
+        "vst3",
+        "clap"
+      ],
+      "systems": [
+        "mac"
+      ],
+      "version": "0.7.0",
+      "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
+      "repo": "shuichi346/deepfilternet3-vst3",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/shuichi346/deepfilternet3-vst3/deepfilternet3-vst3.jpg",
+      "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/shuichi346/deepfilternet3-vst3/deepfilternet3-vst3.flac",
+      "downloads": 299,
+      "stars": 40,
+      "forks": 17,
+      "source": "both",
+      "verified": true,
+      "archived": false,
+      "date": "2026-09-26T08:48:17Z",
+      "updated": "2026-10-12T12:24:41Z",
+      "language": "Rust",
+      "topics": [
+        "audio-plugin",
+        "deepfilternet",
+        "macos",
+        "noise-reduction",
+        "rust",
+        "vst3"
+      ],
+      "files": [
+        {
+          "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "vst3",
+            "clap"
+          ],
+          "size": 88209537,
+          "type": "archive"
+        }
+      ],
+      "mentions": []
+    },
+    {
       "id": "wamphyre/drumcraker",
       "name": "DrumCraker",
       "author": "Wamphyre",
@@ -6323,61 +6421,48 @@
       "mentions": []
     },
     {
-      "id": "shuichi346/deepfilternet3-vst3",
-      "name": "DeepFilterNet3 VST3",
-      "author": "Shuichi",
-      "description": "Real-time and offline noise reduction plugin (VST3 and CLAP) for macOS that embeds the DeepFilterNet3 neural network, with attenuation limit and mix controls.",
+      "id": "loursy/ampforge",
+      "name": "AmpForge",
+      "author": "Loursy",
+      "description": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
       "kind": "effect",
-      "license": "mit",
-      "tags": [
-        "Noise Reduction",
-        "Denoiser",
-        "Neural Network",
-        "DeepFilterNet"
-      ],
+      "license": "gpl-3.0",
+      "tags": [],
       "formats": [
         "vst3",
-        "clap"
+        "clap",
+        "lv2"
       ],
-      "systems": [
-        "mac"
-      ],
-      "version": "0.7.0",
-      "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
-      "repo": "shuichi346/deepfilternet3-vst3",
-      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/shuichi346/deepfilternet3-vst3/deepfilternet3-vst3.jpg",
-      "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/shuichi346/deepfilternet3-vst3/deepfilternet3-vst3.flac",
-      "downloads": 299,
-      "stars": 39,
-      "forks": 17,
-      "source": "both",
-      "verified": true,
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/Loursy/AmpForge",
+      "repo": "loursy/ampforge",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 38,
+      "forks": 4,
+      "source": "github",
+      "verified": false,
       "archived": false,
-      "date": "2026-09-26T08:48:17Z",
-      "updated": "2026-10-12T12:24:41Z",
-      "language": "Rust",
+      "date": null,
+      "updated": "2026-10-28T15:49:33Z",
+      "language": "C++",
       "topics": [
+        "amp-simulator",
         "audio-plugin",
-        "deepfilternet",
-        "macos",
-        "noise-reduction",
-        "rust",
+        "clap",
+        "cpp",
+        "dsp",
+        "guitar",
+        "jack",
+        "linux-audio",
+        "lv2",
+        "music-production",
+        "pipewire",
         "vst3"
       ],
-      "files": [
-        {
-          "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "vst3",
-            "clap"
-          ],
-          "size": 88209537,
-          "type": "archive"
-        }
-      ],
+      "files": [],
       "mentions": []
     },
     {
@@ -6405,7 +6490,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-08-09T20:51:41Z",
+      "updated": "2026-11-28T20:34:52Z",
       "language": "C++",
       "topics": [
         "audiounit",
@@ -6534,6 +6619,48 @@
       "mentions": []
     },
     {
+      "id": "tehguitarist/obsidian-b7000",
+      "name": "Obsidian-B7000",
+      "author": "tehguitarist",
+      "description": "Circuit analysis based audio plugin based on the Darkglass B7K Ultra",
+      "kind": "plugin",
+      "license": "agpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "au"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/tehguitarist/Obsidian-B7000",
+      "repo": "tehguitarist/obsidian-b7000",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 37,
+      "forks": 1,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-24T02:40:23Z",
+      "language": "C++",
+      "topics": [
+        "audio-plugin",
+        "audio-unit",
+        "bass-guitar",
+        "circuit-modeling",
+        "cpp",
+        "juce",
+        "mixing",
+        "overdrive",
+        "vst3",
+        "wave-digital-filter"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "chsh2/slowsampler2",
       "name": "SlowSampler2",
       "author": "chsh2",
@@ -6647,51 +6774,6 @@
       "mentions": []
     },
     {
-      "id": "loursy/ampforge",
-      "name": "AmpForge",
-      "author": "Loursy",
-      "description": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
-      "kind": "effect",
-      "license": "gpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "clap",
-        "lv2"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/Loursy/AmpForge",
-      "repo": "loursy/ampforge",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 36,
-      "forks": 4,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-10-28T15:49:33Z",
-      "language": "C++",
-      "topics": [
-        "amp-simulator",
-        "audio-plugin",
-        "clap",
-        "cpp",
-        "dsp",
-        "guitar",
-        "jack",
-        "linux-audio",
-        "lv2",
-        "music-production",
-        "pipewire",
-        "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
       "id": "astriiddev/bitdos-vst",
       "name": "BitDOS-VST",
       "author": "astriiddev",
@@ -6800,7 +6882,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T22:53:50Z",
+      "updated": "2026-11-30T15:11:47Z",
       "language": "TypeScript",
       "topics": [
         "audio-plugin",
@@ -6898,48 +6980,6 @@
         "saturation",
         "vst",
         "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "tehguitarist/obsidian-b7000",
-      "name": "Obsidian-B7000",
-      "author": "tehguitarist",
-      "description": "Circuit analysis based audio plugin based on the Darkglass B7K Ultra",
-      "kind": "plugin",
-      "license": "agpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "au"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/tehguitarist/Obsidian-B7000",
-      "repo": "tehguitarist/obsidian-b7000",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 35,
-      "forks": 1,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-24T02:40:23Z",
-      "language": "C++",
-      "topics": [
-        "audio-plugin",
-        "audio-unit",
-        "bass-guitar",
-        "circuit-modeling",
-        "cpp",
-        "juce",
-        "mixing",
-        "overdrive",
-        "vst3",
-        "wave-digital-filter"
       ],
       "files": [],
       "mentions": []
@@ -7258,7 +7298,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T00:41:42Z",
+      "updated": "2026-11-29T04:04:48Z",
       "language": "C++",
       "topics": [
         "au",
@@ -7292,7 +7332,7 @@
       "audio": null,
       "downloads": 0,
       "stars": 33,
-      "forks": 12,
+      "forks": 13,
       "source": "github",
       "verified": false,
       "archived": false,
@@ -7313,41 +7353,6 @@
         "vst3",
         "vst3-plugin",
         "x11"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "nimbletools/misstortion1",
-      "name": "misstortion1",
-      "author": "nimbletools",
-      "description": "Old version of the Misstortion plugin. Does its best to be like Logic's Clip Distortion, which makes it very useful for the hardstyle genre.",
-      "kind": "effect",
-      "license": null,
-      "tags": [],
-      "formats": [
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/nimbletools/misstortion1",
-      "repo": "nimbletools/misstortion1",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 33,
-      "forks": 6,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2020-04-18T12:36:33Z",
-      "language": "C++",
-      "topics": [
-        "distortion",
-        "hardstyle",
-        "music-production",
-        "vst"
       ],
       "files": [],
       "mentions": []
@@ -7476,6 +7481,41 @@
       "mentions": []
     },
     {
+      "id": "nimbletools/misstortion1",
+      "name": "misstortion1",
+      "author": "nimbletools",
+      "description": "Old version of the Misstortion plugin. Does its best to be like Logic's Clip Distortion, which makes it very useful for the hardstyle genre.",
+      "kind": "effect",
+      "license": null,
+      "tags": [],
+      "formats": [
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/nimbletools/misstortion1",
+      "repo": "nimbletools/misstortion1",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 32,
+      "forks": 6,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2020-04-18T12:36:33Z",
+      "language": "C++",
+      "topics": [
+        "distortion",
+        "hardstyle",
+        "music-production",
+        "vst"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "attilammagyar/mpe-emulator",
       "name": "mpe-emulator",
       "author": "attilammagyar",
@@ -7555,6 +7595,70 @@
       "mentions": []
     },
     {
+      "id": "longkelvin/midi-chord-detector-plugin",
+      "name": "MIDI Chord Detector",
+      "author": "kelvin",
+      "description": "Lightweight MIDI plugin for real-time chord detection in DAWs, with a full piano keyboard view, grand staff notation panel, and active notes monitor",
+      "kind": "tool",
+      "license": "mit",
+      "tags": [
+        "Chord Recognition",
+        "MIDI",
+        "Notation"
+      ],
+      "formats": [
+        "vst3"
+      ],
+      "systems": [
+        "win"
+      ],
+      "version": "3.1.0",
+      "url": "https://github.com/LongKelvin/midi-chord-detector-plugin",
+      "repo": "longkelvin/midi-chord-detector-plugin",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/longkelvin/midi-chord-detector-plugin/midi-chord-detector-plugin.jpg",
+      "audio": null,
+      "downloads": 513,
+      "stars": 31,
+      "forks": 2,
+      "source": "both",
+      "verified": true,
+      "archived": false,
+      "date": "2026-05-25T16:38:45Z",
+      "updated": "2026-11-30T15:54:54Z",
+      "language": "C++",
+      "topics": [
+        "chord-recognition",
+        "daw",
+        "midi",
+        "music",
+        "music-production-tools",
+        "vst3"
+      ],
+      "files": [
+        {
+          "url": "https://github.com/LongKelvin/midi-chord-detector-plugin/releases/download/v3.1.0-instrument/MIDI.Chord.Detector.Standalone_v3.1.zip",
+          "systems": [
+            "win"
+          ],
+          "formats": [],
+          "size": 3029699,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/LongKelvin/midi-chord-detector-plugin/releases/download/v3.1.0-instrument/MIDI_Chord_Detector_v3.1.vst3.zip",
+          "systems": [
+            "win"
+          ],
+          "formats": [
+            "vst3"
+          ],
+          "size": 2542271,
+          "type": "archive"
+        }
+      ],
+      "mentions": []
+    },
+    {
       "id": "danja/downspout",
       "name": "downspout",
       "author": "danja",
@@ -7578,7 +7682,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T15:20:38Z",
+      "updated": "2026-11-30T12:52:28Z",
       "language": "C++",
       "topics": [
         "daw",
@@ -7625,70 +7729,6 @@
         "juce"
       ],
       "files": [],
-      "mentions": []
-    },
-    {
-      "id": "longkelvin/midi-chord-detector-plugin",
-      "name": "MIDI Chord Detector",
-      "author": "kelvin",
-      "description": "Lightweight MIDI plugin for real-time chord detection in DAWs, with a full piano keyboard view, grand staff notation panel, and active notes monitor",
-      "kind": "tool",
-      "license": "mit",
-      "tags": [
-        "Chord Recognition",
-        "MIDI",
-        "Notation"
-      ],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [
-        "win"
-      ],
-      "version": "3.1.0",
-      "url": "https://github.com/LongKelvin/midi-chord-detector-plugin",
-      "repo": "longkelvin/midi-chord-detector-plugin",
-      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/longkelvin/midi-chord-detector-plugin/midi-chord-detector-plugin.jpg",
-      "audio": null,
-      "downloads": 513,
-      "stars": 30,
-      "forks": 2,
-      "source": "both",
-      "verified": true,
-      "archived": false,
-      "date": "2026-05-25T16:38:45Z",
-      "updated": "2026-09-06T02:33:15Z",
-      "language": "C++",
-      "topics": [
-        "chord-recognition",
-        "daw",
-        "midi",
-        "music",
-        "music-production-tools",
-        "vst3"
-      ],
-      "files": [
-        {
-          "url": "https://github.com/LongKelvin/midi-chord-detector-plugin/releases/download/v3.1.0-instrument/MIDI.Chord.Detector.Standalone_v3.1.zip",
-          "systems": [
-            "win"
-          ],
-          "formats": [],
-          "size": 3029699,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/LongKelvin/midi-chord-detector-plugin/releases/download/v3.1.0-instrument/MIDI_Chord_Detector_v3.1.vst3.zip",
-          "systems": [
-            "win"
-          ],
-          "formats": [
-            "vst3"
-          ],
-          "size": 2542271,
-          "type": "archive"
-        }
-      ],
       "mentions": []
     },
     {
@@ -7802,6 +7842,54 @@
         "audio-plugin",
         "dsp",
         "juce"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
+      "id": "xdarkzx/gigchain-keys",
+      "name": "GigChain-Keys",
+      "author": "xDarkzx",
+      "description": "Free MainStage alternative for Windows, Mac & Linux: a live rig for keyboard players. Your VST3/VST2 plugins, setlists, chord charts, layers & splits, built-in pianos, synths and pads, and a stage-ready Perform mode.",
+      "kind": "instrument",
+      "license": "gpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/xDarkzx/GigChain-Keys",
+      "repo": "xdarkzx/gigchain-keys",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 30,
+      "forks": 0,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-29T20:57:33Z",
+      "language": "C++",
+      "topics": [
+        "audio",
+        "chord-charts",
+        "cpp20",
+        "keyboard",
+        "keyboardist",
+        "linux",
+        "live-music",
+        "live-performance",
+        "macos",
+        "mainstage",
+        "mainstage-alternative",
+        "midi",
+        "music",
+        "qt6",
+        "setlist",
+        "synthesizer"
       ],
       "files": [],
       "mentions": []
@@ -7963,49 +8051,47 @@
       "mentions": []
     },
     {
-      "id": "xdarkzx/gigchain-keys",
-      "name": "GigChain-Keys",
-      "author": "xDarkzx",
-      "description": "Free MainStage alternative for Windows, Mac & Linux: a live rig for keyboard players. Your VST3/VST2 plugins, setlists, chord charts, layers & splits, built-in pianos, synths and pads, and a stage-ready Perform mode.",
-      "kind": "instrument",
-      "license": "gpl-3.0",
+      "id": "shirohata/vc-rs",
+      "name": "vc-rs",
+      "author": "shirohata",
+      "description": "Real-time RVC voice changer in Rust: standalone GUI, CLI, and VST3 plugin running ONNX models on Windows ML or TensorRT",
+      "kind": "plugin",
+      "license": "mit",
       "tags": [],
       "formats": [
-        "vst3",
-        "vst"
+        "vst3"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/xDarkzx/GigChain-Keys",
-      "repo": "xdarkzx/gigchain-keys",
+      "url": "https://github.com/shirohata/vc-rs",
+      "repo": "shirohata/vc-rs",
       "image": null,
       "audio": null,
       "downloads": 0,
-      "stars": 29,
-      "forks": 0,
+      "stars": 28,
+      "forks": 5,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T02:12:27Z",
-      "language": "C++",
+      "updated": "2026-11-05T17:26:56Z",
+      "language": "Rust",
       "topics": [
         "audio",
-        "chord-charts",
-        "cpp20",
-        "keyboard",
-        "keyboardist",
-        "linux",
-        "live-music",
-        "live-performance",
-        "macos",
-        "mainstage",
-        "mainstage-alternative",
-        "midi",
-        "music",
-        "qt6",
-        "setlist",
-        "synthesizer"
+        "directml",
+        "dsp",
+        "egui",
+        "gpu",
+        "onnx",
+        "onnxruntime",
+        "realtime",
+        "rust",
+        "rvc",
+        "speech",
+        "tensorrt",
+        "voice-changer",
+        "voice-conversion",
+        "vst3"
       ],
       "files": [],
       "mentions": []
@@ -8208,52 +8294,6 @@
         "digital-signal-processing",
         "juce-framework",
         "vst",
-        "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "shirohata/vc-rs",
-      "name": "vc-rs",
-      "author": "shirohata",
-      "description": "Real-time RVC voice changer in Rust: standalone GUI, CLI, and VST3 plugin running ONNX models on Windows ML or TensorRT",
-      "kind": "plugin",
-      "license": "mit",
-      "tags": [],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/shirohata/vc-rs",
-      "repo": "shirohata/vc-rs",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 27,
-      "forks": 5,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-05T17:26:56Z",
-      "language": "Rust",
-      "topics": [
-        "audio",
-        "directml",
-        "dsp",
-        "egui",
-        "gpu",
-        "onnx",
-        "onnxruntime",
-        "realtime",
-        "rust",
-        "rvc",
-        "speech",
-        "tensorrt",
-        "voice-changer",
-        "voice-conversion",
         "vst3"
       ],
       "files": [],
@@ -8634,7 +8674,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-22T06:39:15Z",
+      "updated": "2026-11-29T07:17:17Z",
       "language": "TypeScript",
       "topics": [
         "audio",
@@ -9126,6 +9166,46 @@
       "mentions": []
     },
     {
+      "id": "mark12870/cabinet",
+      "name": "cabinet",
+      "author": "Mark12870",
+      "description": "Windows VST plugins on Linux, made easy and built for reliability. Cabinet handles installation, isolated Wine environments, and yabridge for you.",
+      "kind": "plugin",
+      "license": "gpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/Mark12870/cabinet",
+      "repo": "mark12870/cabinet",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 23,
+      "forks": null,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-30T04:37:39Z",
+      "language": "C#",
+      "topics": [
+        "flatpak",
+        "linux",
+        "linux-audio",
+        "music-production",
+        "vst",
+        "vst3",
+        "wine",
+        "yabridge"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "centricular/gstreamer-vst3",
       "name": "gstreamer-vst3",
       "author": "centricular",
@@ -9195,6 +9275,97 @@
         "vst",
         "vst3",
         "vst3-plugins"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
+      "id": "cursedprograms/octaviavsts",
+      "name": "OctaviaVSTs",
+      "author": "CursedPrograms",
+      "description": "OctaviaVSTs: Cursed Entertainment's audio software. Safety Pin, Fuzz14, stringtuner and Solderless: VST3 plugins + standalone apps for strings.",
+      "kind": "effect",
+      "license": null,
+      "tags": [],
+      "formats": [
+        "vst3",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/CursedPrograms/OctaviaVSTs",
+      "repo": "cursedprograms/octaviavsts",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 23,
+      "forks": null,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-09T20:12:12Z",
+      "language": "CSS",
+      "topics": [
+        "asio",
+        "audio-plugin",
+        "audio-plugins",
+        "cpp",
+        "cursed-entertainment",
+        "distortion",
+        "fuzz",
+        "guitar-effects",
+        "guitar-pedals",
+        "juce",
+        "octaviavsts",
+        "standalone",
+        "tuner",
+        "violin",
+        "vst",
+        "vst3"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
+      "id": "qing-audio/plugin-nurse-qq-chainscope-release",
+      "name": "Plugin-Nurse-QQ-ChainScope-Release",
+      "author": "Qing-Audio",
+      "description": "插件护士：响度与音色匹配、多轨对比混合、频谱波形与遮蔽分析。QQ ChainScope: loudness/tone matching, multitrack comparison, mixing and masking analysis.",
+      "kind": "tool",
+      "license": null,
+      "tags": [],
+      "formats": [
+        "vst3",
+        "au"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release",
+      "repo": "qing-audio/plugin-nurse-qq-chainscope-release",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 23,
+      "forks": null,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-27T21:28:38Z",
+      "language": null,
+      "topics": [
+        "audio-analysis",
+        "audio-hardware",
+        "audio-plugin",
+        "audio-unit",
+        "daw",
+        "latency-compensation",
+        "mixing",
+        "phase-alignment",
+        "qing-audio",
+        "spectrum-analyzer",
+        "vst3"
       ],
       "files": [],
       "mentions": []
@@ -9477,46 +9648,6 @@
       "mentions": []
     },
     {
-      "id": "mark12870/cabinet",
-      "name": "cabinet",
-      "author": "Mark12870",
-      "description": "Windows VST plugins on Linux, made easy and built for reliability. Cabinet handles installation, isolated Wine environments, and yabridge for you.",
-      "kind": "plugin",
-      "license": "gpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/Mark12870/cabinet",
-      "repo": "mark12870/cabinet",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 22,
-      "forks": null,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-27T05:30:28Z",
-      "language": "C#",
-      "topics": [
-        "flatpak",
-        "linux",
-        "linux-audio",
-        "music-production",
-        "vst",
-        "vst3",
-        "wine",
-        "yabridge"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
       "id": "dvub/midiometry",
       "name": "midiometry",
       "author": "dvub",
@@ -9549,49 +9680,6 @@
         "nih-plug",
         "rust",
         "typescript",
-        "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "qing-audio/plugin-nurse-qq-chainscope-release",
-      "name": "Plugin-Nurse-QQ-ChainScope-Release",
-      "author": "Qing-Audio",
-      "description": "插件护士：响度与音色匹配、多轨对比混合、频谱波形与遮蔽分析。QQ ChainScope: loudness/tone matching, multitrack comparison, mixing and masking analysis.",
-      "kind": "tool",
-      "license": null,
-      "tags": [],
-      "formats": [
-        "vst3",
-        "au"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release",
-      "repo": "qing-audio/plugin-nurse-qq-chainscope-release",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 22,
-      "forks": null,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-27T21:28:38Z",
-      "language": null,
-      "topics": [
-        "audio-analysis",
-        "audio-hardware",
-        "audio-plugin",
-        "audio-unit",
-        "daw",
-        "latency-compensation",
-        "mixing",
-        "phase-alignment",
-        "qing-audio",
-        "spectrum-analyzer",
         "vst3"
       ],
       "files": [],
@@ -9787,7 +9875,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-22T14:12:49Z",
+      "updated": "2026-11-29T07:16:47Z",
       "language": "C++",
       "topics": [
         "aap",
@@ -10422,6 +10510,54 @@
       "mentions": []
     },
     {
+      "id": "ccoors/dussek",
+      "name": "dussek",
+      "author": "ccoors",
+      "description": "A free, physically modeled piano, harpsichords, harps and percussion: LV2, CLAP and VST3 plugin and standalone for Linux, Windows and macOS (Rust engine, C++ plugin)",
+      "kind": "instrument",
+      "license": "agpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/ccoors/dussek",
+      "repo": "ccoors/dussek",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 18,
+      "forks": 3,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-28T09:31:52Z",
+      "language": "Rust",
+      "topics": [
+        "audio-plugin",
+        "clap",
+        "dpf",
+        "dsp",
+        "harpsichord",
+        "linux-audio",
+        "lv2-plugin",
+        "midi",
+        "music",
+        "physical-modeling",
+        "piano",
+        "rust",
+        "synthesizer",
+        "virtual-instrument",
+        "vst3"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "bgivenb/easymeter",
       "name": "EasyMeter",
       "author": "bgivenb",
@@ -10460,6 +10596,124 @@
         "vst3"
       ],
       "files": [],
+      "mentions": []
+    },
+    {
+      "id": "tywr/orbital-bass-engine",
+      "name": "Orbital Bass Engine",
+      "author": "Tanguy VIVIER",
+      "description": "An open-source bass guitar audio plugin built with JUCE, providing a complete signal chain for bass tone shaping — analog-modeled compression, vintage-style drive amplification, and a post-amp effects rack.",
+      "kind": "effect",
+      "license": "gpl-3.0",
+      "tags": [
+        "Bass",
+        "Compression",
+        "Amp Simulation",
+        "Effects Chain"
+      ],
+      "formats": [
+        "vst3",
+        "au",
+        "vst"
+      ],
+      "systems": [
+        "linux",
+        "mac",
+        "win"
+      ],
+      "version": "1.8.0",
+      "url": "https://github.com/tywr/orbital-bass-engine",
+      "repo": "tywr/orbital-bass-engine",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/tywr/orbital-bass-engine/orbital-bass-engine.jpg",
+      "audio": null,
+      "downloads": 88,
+      "stars": 17,
+      "forks": 0,
+      "source": "both",
+      "verified": true,
+      "archived": false,
+      "date": "2026-07-08T20:20:27Z",
+      "updated": "2026-11-03T10:31:18Z",
+      "language": "C++",
+      "topics": [
+        "au",
+        "bass",
+        "bass-guitar",
+        "darkglass",
+        "free",
+        "juce",
+        "open-source",
+        "overdrive",
+        "real-time",
+        "standalone",
+        "vst"
+      ],
+      "files": [
+        {
+          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-linux-vst3.tar.gz",
+          "systems": [
+            "linux"
+          ],
+          "formats": [
+            "vst3"
+          ],
+          "size": 3091101,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-linux-standalone.tar.gz",
+          "systems": [
+            "linux"
+          ],
+          "formats": [],
+          "size": 3114340,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-macos.dmg",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "vst3",
+            "au"
+          ],
+          "size": 7733280,
+          "type": "installer"
+        },
+        {
+          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-macos-intel.dmg",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "vst3",
+            "au"
+          ],
+          "size": 8725810,
+          "type": "installer"
+        },
+        {
+          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-windows-vst3.zip",
+          "systems": [
+            "win"
+          ],
+          "formats": [
+            "vst3"
+          ],
+          "size": 3573270,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-windows-standalone.zip",
+          "systems": [
+            "win"
+          ],
+          "formats": [],
+          "size": 3535153,
+          "type": "archive"
+        }
+      ],
       "mentions": []
     },
     {
@@ -10727,124 +10981,6 @@
       "mentions": []
     },
     {
-      "id": "tywr/orbital-bass-engine",
-      "name": "Orbital Bass Engine",
-      "author": "Tanguy VIVIER",
-      "description": "An open-source bass guitar audio plugin built with JUCE, providing a complete signal chain for bass tone shaping — analog-modeled compression, vintage-style drive amplification, and a post-amp effects rack.",
-      "kind": "effect",
-      "license": "gpl-3.0",
-      "tags": [
-        "Bass",
-        "Compression",
-        "Amp Simulation",
-        "Effects Chain"
-      ],
-      "formats": [
-        "vst3",
-        "au",
-        "vst"
-      ],
-      "systems": [
-        "linux",
-        "mac",
-        "win"
-      ],
-      "version": "1.8.0",
-      "url": "https://github.com/tywr/orbital-bass-engine",
-      "repo": "tywr/orbital-bass-engine",
-      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/tywr/orbital-bass-engine/orbital-bass-engine.jpg",
-      "audio": null,
-      "downloads": 88,
-      "stars": 16,
-      "forks": 0,
-      "source": "both",
-      "verified": true,
-      "archived": false,
-      "date": "2026-07-08T20:20:27Z",
-      "updated": "2026-11-03T10:31:18Z",
-      "language": "C++",
-      "topics": [
-        "au",
-        "bass",
-        "bass-guitar",
-        "darkglass",
-        "free",
-        "juce",
-        "open-source",
-        "overdrive",
-        "real-time",
-        "standalone",
-        "vst"
-      ],
-      "files": [
-        {
-          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-linux-vst3.tar.gz",
-          "systems": [
-            "linux"
-          ],
-          "formats": [
-            "vst3"
-          ],
-          "size": 3091101,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-linux-standalone.tar.gz",
-          "systems": [
-            "linux"
-          ],
-          "formats": [],
-          "size": 3114340,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-macos.dmg",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "vst3",
-            "au"
-          ],
-          "size": 7733280,
-          "type": "installer"
-        },
-        {
-          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-macos-intel.dmg",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "vst3",
-            "au"
-          ],
-          "size": 8725810,
-          "type": "installer"
-        },
-        {
-          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-windows-vst3.zip",
-          "systems": [
-            "win"
-          ],
-          "formats": [
-            "vst3"
-          ],
-          "size": 3573270,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/tywr/orbital-bass-engine/releases/download/v1.8.0/orbital-bass-engine-windows-standalone.zip",
-          "systems": [
-            "win"
-          ],
-          "formats": [],
-          "size": 3535153,
-          "type": "archive"
-        }
-      ],
-      "mentions": []
-    },
-    {
       "id": "matth-ewe-f/audio-plugin-delay-intervals",
       "name": "Delay Intervals",
       "author": "Matth-ewe-f",
@@ -10913,54 +11049,6 @@
           "type": "archive"
         }
       ],
-      "mentions": []
-    },
-    {
-      "id": "ccoors/dussek",
-      "name": "dussek",
-      "author": "ccoors",
-      "description": "A free, physically modeled piano, harpsichords, harps and percussion: LV2, CLAP and VST3 plugin and standalone for Linux, Windows and macOS (Rust engine, C++ plugin)",
-      "kind": "instrument",
-      "license": "agpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "clap",
-        "lv2"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/ccoors/dussek",
-      "repo": "ccoors/dussek",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 16,
-      "forks": 3,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-28T09:31:52Z",
-      "language": "Rust",
-      "topics": [
-        "audio-plugin",
-        "clap",
-        "dpf",
-        "dsp",
-        "harpsichord",
-        "linux-audio",
-        "lv2-plugin",
-        "midi",
-        "music",
-        "physical-modeling",
-        "piano",
-        "rust",
-        "synthesizer",
-        "virtual-instrument",
-        "vst3"
-      ],
-      "files": [],
       "mentions": []
     },
     {
@@ -11682,7 +11770,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T07:59:07Z",
+      "updated": "2026-11-29T07:14:25Z",
       "language": "Rust",
       "topics": [
         "audio",
@@ -12460,6 +12548,47 @@
       "mentions": []
     },
     {
+      "id": "akiromusic/akitilt",
+      "name": "AkiTilt",
+      "author": "AkiroMusic",
+      "description": "Formant & texture morph plugin for Botanica (petalcore) makers — VST3 / AU / Standalone, Windows & macOS. 为 Botanica 制作人打造的变形与质感插件",
+      "kind": "plugin",
+      "license": "gpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "au"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/AkiroMusic/AkiTilt",
+      "repo": "akiromusic/akitilt",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 13,
+      "forks": 1,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-03T18:29:11Z",
+      "language": "C++",
+      "topics": [
+        "audio-plugin",
+        "audio-unit",
+        "cmake",
+        "cpp",
+        "dsp",
+        "formant",
+        "juce",
+        "petalcore",
+        "vst3"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "carrotflakes/benihora",
       "name": "benihora",
       "author": "carrotflakes",
@@ -12669,7 +12798,7 @@
       "id": "asuka-glorp/glorpdrums",
       "name": "GlorpDrums",
       "author": "asuka-glorp",
-      "description": "Standalone app and VST3/LV2 drum plugin for linux",
+      "description": "Standalone app and VST3/LV2 drum plugin for Linux and Windows",
       "kind": "instrument",
       "license": "agpl-3.0",
       "tags": [],
@@ -12690,7 +12819,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-18T21:06:53Z",
+      "updated": "2026-11-29T22:55:05Z",
       "language": "C++",
       "topics": [
         "ardour",
@@ -12747,6 +12876,126 @@
         "wave-digital-filter"
       ],
       "files": [],
+      "mentions": []
+    },
+    {
+      "id": "davemollen/dm-whammy",
+      "name": "dm-Whammy",
+      "author": "Dave Mollen",
+      "description": "Pitchshift plugin",
+      "kind": "effect",
+      "license": "gpl-3.0",
+      "tags": [
+        "pitch-shift",
+        "Au"
+      ],
+      "formats": [
+        "vst3",
+        "au",
+        "clap",
+        "lv2"
+      ],
+      "systems": [
+        "mac",
+        "linux",
+        "win"
+      ],
+      "version": "0.1.1",
+      "url": "https://github.com/davemollen/dm-Whammy",
+      "repo": "davemollen/dm-whammy",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/davemollen/dm-whammy/dm-whammy.jpg",
+      "audio": null,
+      "downloads": 434,
+      "stars": 12,
+      "forks": 0,
+      "source": "both",
+      "verified": true,
+      "archived": false,
+      "date": "2026-10-30T14:38:45Z",
+      "updated": "2026-10-30T14:38:45Z",
+      "language": "Rust",
+      "topics": [
+        "au",
+        "audio-plugin",
+        "clap",
+        "lv2",
+        "vst3"
+      ],
+      "files": [
+        {
+          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-macos.zip",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "vst3",
+            "au",
+            "clap",
+            "lv2"
+          ],
+          "size": 21399045,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduo-new.zip",
+          "systems": [
+            "linux"
+          ],
+          "formats": [
+            "lv2"
+          ],
+          "size": 923064,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduox-new.zip",
+          "systems": [
+            "linux"
+          ],
+          "formats": [
+            "lv2"
+          ],
+          "size": 912494,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-moddwarf-new.zip",
+          "systems": [
+            "linux"
+          ],
+          "formats": [
+            "lv2"
+          ],
+          "size": 912245,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-ubuntu.zip",
+          "systems": [
+            "linux"
+          ],
+          "formats": [
+            "vst3",
+            "clap",
+            "lv2"
+          ],
+          "size": 8022730,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-windows.zip",
+          "systems": [
+            "win"
+          ],
+          "formats": [
+            "vst3",
+            "clap",
+            "lv2"
+          ],
+          "size": 7405769,
+          "type": "archive"
+        }
+      ],
       "mentions": []
     },
     {
@@ -13013,42 +13262,51 @@
       "mentions": []
     },
     {
-      "id": "akiromusic/akitilt",
-      "name": "AkiTilt",
-      "author": "AkiroMusic",
-      "description": "Formant & texture morph plugin for Botanica (petalcore) makers — VST3 / AU / Standalone, Windows & macOS. 为 Botanica 制作人打造的变形与质感插件",
-      "kind": "plugin",
-      "license": "gpl-3.0",
+      "id": "odoare/camshaft",
+      "name": "Camshaft",
+      "author": "odoare",
+      "description": "Range wavetable synth plugin (VST3, CLAP, AU): turn any audio file into up to four wavetable oscillators, with a timing belt of cross-modulation, 16 modulators and built-in effects",
+      "kind": "sampler",
+      "license": "noassertion",
       "tags": [],
       "formats": [
         "vst3",
-        "au"
+        "clap",
+        "au",
+        "vst"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/AkiroMusic/AkiTilt",
-      "repo": "akiromusic/akitilt",
+      "url": "https://github.com/odoare/Camshaft",
+      "repo": "odoare/camshaft",
       "image": null,
       "audio": null,
       "downloads": 0,
       "stars": 12,
-      "forks": 1,
+      "forks": null,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-03T18:29:11Z",
+      "updated": "2026-11-28T09:25:53Z",
       "language": "C++",
       "topics": [
         "audio-plugin",
         "audio-unit",
-        "cmake",
+        "clap",
+        "clap-plugin",
         "cpp",
         "dsp",
-        "formant",
+        "fm-synthesis",
+        "granular",
+        "hard-sync",
         "juce",
-        "petalcore",
-        "vst3"
+        "modulation",
+        "music-production",
+        "open-source",
+        "sampler",
+        "sound-design",
+        "synthesizer"
       ],
       "files": [],
       "mentions": []
@@ -13369,126 +13627,6 @@
       "mentions": []
     },
     {
-      "id": "davemollen/dm-whammy",
-      "name": "dm-Whammy",
-      "author": "Dave Mollen",
-      "description": "Pitchshift plugin",
-      "kind": "effect",
-      "license": "gpl-3.0",
-      "tags": [
-        "pitch-shift",
-        "Au"
-      ],
-      "formats": [
-        "vst3",
-        "au",
-        "clap",
-        "lv2"
-      ],
-      "systems": [
-        "mac",
-        "linux",
-        "win"
-      ],
-      "version": "0.1.1",
-      "url": "https://github.com/davemollen/dm-Whammy",
-      "repo": "davemollen/dm-whammy",
-      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/davemollen/dm-whammy/dm-whammy.jpg",
-      "audio": null,
-      "downloads": 434,
-      "stars": 11,
-      "forks": 0,
-      "source": "both",
-      "verified": true,
-      "archived": false,
-      "date": "2026-10-30T14:38:45Z",
-      "updated": "2026-10-30T14:38:45Z",
-      "language": "Rust",
-      "topics": [
-        "au",
-        "audio-plugin",
-        "clap",
-        "lv2",
-        "vst3"
-      ],
-      "files": [
-        {
-          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-macos.zip",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "vst3",
-            "au",
-            "clap",
-            "lv2"
-          ],
-          "size": 21399045,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduo-new.zip",
-          "systems": [
-            "linux"
-          ],
-          "formats": [
-            "lv2"
-          ],
-          "size": 923064,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduox-new.zip",
-          "systems": [
-            "linux"
-          ],
-          "formats": [
-            "lv2"
-          ],
-          "size": 912494,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-moddwarf-new.zip",
-          "systems": [
-            "linux"
-          ],
-          "formats": [
-            "lv2"
-          ],
-          "size": 912245,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-ubuntu.zip",
-          "systems": [
-            "linux"
-          ],
-          "formats": [
-            "vst3",
-            "clap",
-            "lv2"
-          ],
-          "size": 8022730,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-windows.zip",
-          "systems": [
-            "win"
-          ],
-          "formats": [
-            "vst3",
-            "clap",
-            "lv2"
-          ],
-          "size": 7405769,
-          "type": "archive"
-        }
-      ],
-      "mentions": []
-    },
-    {
       "id": "davemollen/dm-rat",
       "name": "dm-Rat",
       "author": "Dave Mollen",
@@ -13739,7 +13877,7 @@
       "verified": true,
       "archived": false,
       "date": "2026-04-19T03:20:21Z",
-      "updated": "2026-09-15T01:21:23Z",
+      "updated": "2026-11-30T03:50:41Z",
       "language": "Rust",
       "topics": [
         "airwindows",
@@ -13928,56 +14066,6 @@
         "music",
         "plugin",
         "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "odoare/camshaft",
-      "name": "Camshaft",
-      "author": "odoare",
-      "description": "Range wavetable synth plugin (VST3, CLAP, AU): turn any audio file into up to four wavetable oscillators, with a timing belt of cross-modulation, 16 modulators and built-in effects",
-      "kind": "sampler",
-      "license": "noassertion",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "clap",
-        "au",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/odoare/Camshaft",
-      "repo": "odoare/camshaft",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 11,
-      "forks": null,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-28T09:25:53Z",
-      "language": "C++",
-      "topics": [
-        "audio-plugin",
-        "audio-unit",
-        "clap",
-        "clap-plugin",
-        "cpp",
-        "dsp",
-        "fm-synthesis",
-        "granular",
-        "hard-sync",
-        "juce",
-        "modulation",
-        "music-production",
-        "open-source",
-        "sampler",
-        "sound-design",
-        "synthesizer"
       ],
       "files": [],
       "mentions": []
@@ -14368,89 +14456,6 @@
             "vst3"
           ],
           "size": 7364096,
-          "type": "archive"
-        }
-      ],
-      "mentions": []
-    },
-    {
-      "id": "rochen-sound-collective/modular-collection",
-      "name": "Modular::Patterns",
-      "author": "Rochen Sound Collective",
-      "description": "A MIDI arpeggiator that separates a chord channel from a rhythmic pattern channel, so a chord progression's timing and voicing can be edited independently in the DAW's own MIDI clip editor. Bitwig-only for now.",
-      "kind": "generator",
-      "license": "gpl-3.0",
-      "tags": [
-        "Arpeggiator",
-        "Midi Effect",
-        "Chord",
-        "Midi"
-      ],
-      "formats": [
-        "vst3",
-        "clap"
-      ],
-      "systems": [
-        "mac",
-        "linux",
-        "win"
-      ],
-      "version": "0.1.0-beta.2",
-      "url": "https://github.com/rochen-sound-collective/modular_collection",
-      "repo": "rochen-sound-collective/modular_collection",
-      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/rochen-sound-collective/modular-collection/modular-collection.jpg",
-      "audio": null,
-      "downloads": 72,
-      "stars": 10,
-      "forks": 0,
-      "source": "both",
-      "verified": true,
-      "archived": false,
-      "date": "2022-11-24T23:16:09Z",
-      "updated": "2026-10-08T13:58:23Z",
-      "language": "Rust",
-      "topics": [
-        "audioplugin",
-        "bitwig-studio",
-        "clap",
-        "midi",
-        "vst3"
-      ],
-      "files": [
-        {
-          "url": "https://github.com/rochen-sound-collective/modular_collection/releases/download/v0.1.0-beta.2/modular-collection-71107ef-macos-universal.zip",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "vst3",
-            "clap"
-          ],
-          "size": 2042255,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/rochen-sound-collective/modular_collection/releases/download/v0.1.0-beta.2/modular-collection-71107ef-ubuntu-18.04.zip",
-          "systems": [
-            "linux"
-          ],
-          "formats": [
-            "vst3",
-            "clap"
-          ],
-          "size": 1116391,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/rochen-sound-collective/modular_collection/releases/download/v0.1.0-beta.2/modular-collection-71107ef-windows.zip",
-          "systems": [
-            "win"
-          ],
-          "formats": [
-            "vst3",
-            "clap"
-          ],
-          "size": 844265,
           "type": "archive"
         }
       ],
@@ -14867,36 +14872,43 @@
       "mentions": []
     },
     {
-      "id": "joergbitzer/jadespectrogram",
-      "name": "JadeSpectrogram",
-      "author": "JoergBitzer",
-      "description": "A spectrogram VST Plugin",
-      "kind": "plugin",
-      "license": "mit",
+      "id": "odoare/fxmefx",
+      "name": "FxmeFX",
+      "author": "odoare",
+      "description": "A collection of classical audio plugins",
+      "kind": "effect",
+      "license": "agpl-3.0",
       "tags": [],
       "formats": [
         "vst3",
-        "vst"
+        "clap",
+        "au"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/JoergBitzer/JadeSpectrogram",
-      "repo": "joergbitzer/jadespectrogram",
+      "url": "https://github.com/odoare/FxmeFX",
+      "repo": "odoare/fxmefx",
       "image": null,
       "audio": null,
       "downloads": 0,
       "stars": 10,
-      "forks": 0,
+      "forks": null,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-02-09T11:53:09Z",
+      "updated": "2026-11-28T09:23:57Z",
       "language": "C++",
       "topics": [
-        "juce",
-        "spectrogram",
-        "vst3"
+        "audio-processing",
+        "audio-unit",
+        "clap-plugin",
+        "compressor-plugin",
+        "deesser",
+        "equalizer",
+        "limiter",
+        "reverb",
+        "vst3-plugin"
       ],
       "files": [],
       "mentions": []
@@ -14934,42 +14946,6 @@
         "compressor",
         "cpp14",
         "juce"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "kirby01/kfuzz",
-      "name": "KFuzz",
-      "author": "Kirby01",
-      "description": "Fuzz/Octave effect Plugin for Electric Guitar or Bass Guitar.",
-      "kind": "effect",
-      "license": "mit",
-      "tags": [],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/Kirby01/KFuzz",
-      "repo": "kirby01/kfuzz",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 10,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-02-12T05:30:45Z",
-      "language": "C++",
-      "topics": [
-        "audio",
-        "cplusplus",
-        "dsp",
-        "juce-plugins",
-        "vst3"
       ],
       "files": [],
       "mentions": []
@@ -15030,7 +15006,7 @@
       "audio": null,
       "downloads": 0,
       "stars": 10,
-      "forks": null,
+      "forks": 0,
       "source": "github",
       "verified": false,
       "archived": false,
@@ -15042,6 +15018,45 @@
         "vst",
         "vst3",
         "webrtc"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
+      "id": "1337133713377/reka",
+      "name": "reka",
+      "author": "1337133713377",
+      "description": "La console de mixage tout-en-un pour Windows Voicemeeter pour le son, tes plugins VST pour les effets, une seule fenêtre pour tout piloter , Un seul fichier, rien à installer · mises à jour automatiques",
+      "kind": "plugin",
+      "license": null,
+      "tags": [],
+      "formats": [
+        "vst3",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/1337133713377/reka",
+      "repo": "1337133713377/reka",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 10,
+      "forks": null,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-29T23:43:26Z",
+      "language": "Python",
+      "topics": [
+        "audio",
+        "discord",
+        "vst-plugin",
+        "vst-plugins",
+        "vst2",
+        "vst3",
+        "vst3-plugin"
       ],
       "files": [],
       "mentions": []
@@ -15066,7 +15081,7 @@
       "audio": null,
       "downloads": 0,
       "stars": 10,
-      "forks": null,
+      "forks": 0,
       "source": "github",
       "verified": false,
       "archived": false,
@@ -15118,42 +15133,6 @@
         "rompler",
         "sw-10",
         "vst"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "hotwatermorning/vst3pluginstarter",
-      "name": "Vst3PluginStarter",
-      "author": "hotwatermorning",
-      "description": "A helper application to setup new VST3 plugin build targets.",
-      "kind": "plugin",
-      "license": null,
-      "tags": [],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/hotwatermorning/Vst3PluginStarter",
-      "repo": "hotwatermorning/vst3pluginstarter",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 10,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2020-05-12T15:40:23Z",
-      "language": "C++",
-      "topics": [
-        "audio",
-        "gradle",
-        "msvc",
-        "vst3",
-        "xcode"
       ],
       "files": [],
       "mentions": []
@@ -15752,12 +15731,12 @@
       "audio": null,
       "downloads": 0,
       "stars": 9,
-      "forks": 1,
+      "forks": 2,
       "source": "github",
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T21:21:19Z",
+      "updated": "2026-11-30T15:46:48Z",
       "language": "Rust",
       "topics": [
         "ai",
@@ -15808,45 +15787,6 @@
         "plugins",
         "vst",
         "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "1337133713377/reka",
-      "name": "reka",
-      "author": "1337133713377",
-      "description": "La console de mixage tout-en-un pour Windows Voicemeeter pour le son, tes plugins VST pour les effets, une seule fenêtre pour tout piloter , Un seul fichier, rien à installer · mises à jour automatiques",
-      "kind": "plugin",
-      "license": null,
-      "tags": [],
-      "formats": [
-        "vst3",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/1337133713377/reka",
-      "repo": "1337133713377/reka",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 9,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-27T18:07:09Z",
-      "language": "Python",
-      "topics": [
-        "audio",
-        "discord",
-        "vst-plugin",
-        "vst-plugins",
-        "vst2",
-        "vst3",
-        "vst3-plugin"
       ],
       "files": [],
       "mentions": []
@@ -15921,7 +15861,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T03:50:01Z",
+      "updated": "2026-11-30T03:55:28Z",
       "language": "Python",
       "topics": [
         "audio",
@@ -16457,7 +16397,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-26T21:00:43Z",
+      "updated": "2026-11-29T16:36:59Z",
       "language": "Rust",
       "topics": [
         "audio-plugin",
@@ -17172,6 +17112,81 @@
             "aax"
           ],
           "size": 19935284,
+          "type": "archive"
+        }
+      ],
+      "mentions": []
+    },
+    {
+      "id": "auditive-tokyo/boombaby",
+      "name": "Boom Baby",
+      "author": "AUDITIVE",
+      "description": "3-channel kick enhancement and synthesis plugin for both audio-track processing and MIDI-triggered kick workflows",
+      "kind": "instrument",
+      "license": "gpl-3.0",
+      "tags": [
+        "Kick",
+        "Drum Synth",
+        "808"
+      ],
+      "formats": [
+        "au",
+        "vst3"
+      ],
+      "systems": [
+        "mac"
+      ],
+      "version": "0.9.0",
+      "url": "https://github.com/auditive-tokyo/BoomBaby",
+      "repo": "auditive-tokyo/boombaby",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/auditive-tokyo/boombaby/boombaby.jpg",
+      "audio": null,
+      "downloads": 182,
+      "stars": 6,
+      "forks": 0,
+      "source": "both",
+      "verified": true,
+      "archived": false,
+      "date": "2026-03-21T13:45:48Z",
+      "updated": "2026-03-23T12:02:52Z",
+      "language": "C++",
+      "topics": [
+        "808",
+        "apple-silicon",
+        "audio-plugin",
+        "audio-synthesis",
+        "audio-unit",
+        "cpp",
+        "drum-synth",
+        "dsp",
+        "juce",
+        "kickdrum",
+        "macos",
+        "sound-design",
+        "sub-bass",
+        "vst3"
+      ],
+      "files": [
+        {
+          "url": "https://github.com/auditive-tokyo/BoomBaby/releases/download/v0.9.0/BoomBaby-0.9.0-AU-macOS.zip",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "au"
+          ],
+          "size": 2318756,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/auditive-tokyo/BoomBaby/releases/download/v0.9.0/BoomBaby-0.9.0-VST3-macOS.zip",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "vst3"
+          ],
+          "size": 2319639,
           "type": "archive"
         }
       ],
@@ -18042,81 +18057,6 @@
       "mentions": []
     },
     {
-      "id": "auditive-tokyo/boombaby",
-      "name": "Boom Baby",
-      "author": "AUDITIVE",
-      "description": "3-channel kick enhancement and synthesis plugin for both audio-track processing and MIDI-triggered kick workflows",
-      "kind": "instrument",
-      "license": "gpl-3.0",
-      "tags": [
-        "Kick",
-        "Drum Synth",
-        "808"
-      ],
-      "formats": [
-        "au",
-        "vst3"
-      ],
-      "systems": [
-        "mac"
-      ],
-      "version": "0.9.0",
-      "url": "https://github.com/auditive-tokyo/BoomBaby",
-      "repo": "auditive-tokyo/boombaby",
-      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/auditive-tokyo/boombaby/boombaby.jpg",
-      "audio": null,
-      "downloads": 182,
-      "stars": 5,
-      "forks": 0,
-      "source": "both",
-      "verified": true,
-      "archived": false,
-      "date": "2026-03-21T13:45:48Z",
-      "updated": "2026-03-23T12:02:52Z",
-      "language": "C++",
-      "topics": [
-        "808",
-        "apple-silicon",
-        "audio-plugin",
-        "audio-synthesis",
-        "audio-unit",
-        "cpp",
-        "drum-synth",
-        "dsp",
-        "juce",
-        "kickdrum",
-        "macos",
-        "sound-design",
-        "sub-bass",
-        "vst3"
-      ],
-      "files": [
-        {
-          "url": "https://github.com/auditive-tokyo/BoomBaby/releases/download/v0.9.0/BoomBaby-0.9.0-AU-macOS.zip",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "au"
-          ],
-          "size": 2318756,
-          "type": "archive"
-        },
-        {
-          "url": "https://github.com/auditive-tokyo/BoomBaby/releases/download/v0.9.0/BoomBaby-0.9.0-VST3-macOS.zip",
-          "systems": [
-            "mac"
-          ],
-          "formats": [
-            "vst3"
-          ],
-          "size": 2319639,
-          "type": "archive"
-        }
-      ],
-      "mentions": []
-    },
-    {
       "id": "oliverrasmussen/equinox",
       "name": "Equinox",
       "author": "Oliver Rasmussen",
@@ -18437,7 +18377,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T10:35:30Z",
+      "updated": "2026-11-30T09:53:50Z",
       "language": "C++",
       "topics": [
         "audio",
@@ -18507,7 +18447,7 @@
       "id": "pcdlin/fmvibe",
       "name": "FMVibe",
       "author": "pcdlin",
-      "description": "A six-operator FM synthesizer as a CLAP/VST3 instrument plugin for Windows and Linux. Works in the spirit of other popular FM synths.",
+      "description": "A six-operator FM synthesizer as a CLAP/VST3 instrument plugin for Windows and Linux.",
       "kind": "instrument",
       "license": "mit",
       "tags": [],
@@ -18529,7 +18469,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T11:07:59Z",
+      "updated": "2026-11-29T21:18:49Z",
       "language": "C++",
       "topics": [
         "clap",
@@ -18664,7 +18604,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T14:51:25Z",
+      "updated": "2026-11-30T05:51:16Z",
       "language": "C++",
       "topics": [
         "clap-plugin",
@@ -19290,8 +19230,8 @@
       "mentions": []
     },
     {
-      "id": "frankdrebin893/hojt-audio",
-      "name": "hojt-audio",
+      "id": "frankdrebin893/hojte-audio",
+      "name": "hojte-audio",
       "author": "FrankDrebin893",
       "description": "HØJT Audio: free VST3 and CLAP plugins for guitar and drums. A guitar amp with ten pedals, a drum kit with no samples, a low-latency pitch shifter.",
       "kind": "instrument",
@@ -19303,8 +19243,8 @@
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/FrankDrebin893/hojt-audio",
-      "repo": "frankdrebin893/hojt-audio",
+      "url": "https://github.com/FrankDrebin893/hojte-audio",
+      "repo": "frankdrebin893/hojte-audio",
       "image": null,
       "audio": null,
       "downloads": 0,
@@ -19314,7 +19254,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T03:59:27Z",
+      "updated": "2026-11-30T16:52:10Z",
       "language": "Rust",
       "topics": [
         "audio-plugin",
@@ -19566,7 +19506,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T03:35:49Z",
+      "updated": "2026-11-28T18:20:13Z",
       "language": "Rust",
       "topics": [
         "audio",
@@ -19821,6 +19761,90 @@
       "mentions": []
     },
     {
+      "id": "rickrossati/substance",
+      "name": "substance",
+      "author": "RickRossati",
+      "description": "SUBSTANCE, Hybrid Bass Engine. Bass plugin in VST3 and Standalone for Windows and Linux. Five sonic identities, tone learning, cabinet IR. Made by a bass player.",
+      "kind": "plugin",
+      "license": "noassertion",
+      "tags": [],
+      "formats": [
+        "vst3"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/RickRossati/substance",
+      "repo": "rickrossati/substance",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 4,
+      "forks": 0,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-09-27T16:03:46Z",
+      "language": null,
+      "topics": [
+        "audio",
+        "audio-plugin",
+        "bass",
+        "bass-amp",
+        "bass-guitar",
+        "cabinet-ir",
+        "dsp",
+        "juce",
+        "linux-audio",
+        "music-production",
+        "vst3",
+        "windows"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
+      "id": "zeroday-labz/voice-changer",
+      "name": "voice-changer",
+      "author": "ZeroDay-Labz",
+      "description": "Realtime voice changer for Linux: natural pitch shifting, effects, presets and local AI voices, as a PipeWire microphone and a CLAP plugin",
+      "kind": "plugin",
+      "license": "mit",
+      "tags": [],
+      "formats": [
+        "clap"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/ZeroDay-Labz/voice-changer",
+      "repo": "zeroday-labz/voice-changer",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 4,
+      "forks": 0,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-18T21:39:19Z",
+      "language": "Rust",
+      "topics": [
+        "ai-voice",
+        "audio",
+        "clap-plugin",
+        "iced",
+        "linux",
+        "pipewire",
+        "rocm",
+        "rust",
+        "rvc",
+        "voice-changer"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "sleepingsw0rd/z-filter-v2",
       "name": "Z-Filter-v2",
       "author": "sleepingsw0rd",
@@ -19950,7 +19974,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-22T13:36:20Z",
+      "updated": "2026-11-29T07:17:41Z",
       "language": "Kotlin",
       "topics": [
         "aap",
@@ -20207,6 +20231,49 @@
       "mentions": []
     },
     {
+      "id": "c-kick/hnl-vsts",
+      "name": "hnl-vsts",
+      "author": "c-kick",
+      "description": "Free (VST3, CLAP & Audio Unit) audio plugins by hnldesign/c_kick",
+      "kind": "plugin",
+      "license": "gpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "clap",
+        "au",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/c-kick/hnl-vsts",
+      "repo": "c-kick/hnl-vsts",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 3,
+      "forks": 0,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-28T21:06:58Z",
+      "language": "C++",
+      "topics": [
+        "audio-effects",
+        "audio-effects-plugin",
+        "audio-unit",
+        "clap",
+        "clap-plugin",
+        "music-production",
+        "vst",
+        "vst-plugin",
+        "vst3"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "jackherz/model-cycles-plugin",
       "name": "model-cycles-plugin",
       "author": "Jackherz",
@@ -20310,7 +20377,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T00:38:14Z",
+      "updated": "2026-11-30T12:13:19Z",
       "language": "TypeScript",
       "topics": [
         "amp-simulator",
@@ -20412,6 +20479,44 @@
       "mentions": []
     },
     {
+      "id": "fabionet/pedal-trinity",
+      "name": "Pedal-Trinity",
+      "author": "fabionet",
+      "description": "Pedal Trinity - Overdrive, Distortion & 7-band Graphic EQ guitar plugin (VST3/LV2/Standalone, JUCE 7, GPLv3) by FabioNET",
+      "kind": "effect",
+      "license": "gpl-3.0",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "lv2"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/fabionet/Pedal-Trinity",
+      "repo": "fabionet/pedal-trinity",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 3,
+      "forks": 0,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-11-02T08:41:22Z",
+      "language": "C++",
+      "topics": [
+        "asio",
+        "audio-plugin",
+        "guitar-effects",
+        "juce",
+        "lv2",
+        "vst3"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "huberp/phu-splitter",
       "name": "phu-splitter",
       "author": "huberp",
@@ -20490,51 +20595,6 @@
       "mentions": []
     },
     {
-      "id": "speakingcolors/purrfect-cut",
-      "name": "purrfect-cut",
-      "author": "SpeakingColors",
-      "description": "Audio editor and VST plugin from one install (Linux, Windows, macOS): cut, trim, fade, normalise, reverse, plus Auto-Tune style pitch pages for voices and leads. Free and open source.",
-      "kind": "sampler",
-      "license": "agpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/SpeakingColors/purrfect-cut",
-      "repo": "speakingcolors/purrfect-cut",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 3,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-16T19:44:31Z",
-      "language": "C++",
-      "topics": [
-        "audio-editor",
-        "audio-plugin",
-        "auto-tune",
-        "cpp",
-        "free-vst",
-        "juce",
-        "linux-audio",
-        "music-production",
-        "open-source",
-        "pitch-correction",
-        "sampler",
-        "vst3",
-        "wave-editor"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
       "id": "viljavai/ribcrusher",
       "name": "RibCrusher",
       "author": "viljavai",
@@ -20567,43 +20627,6 @@
         "juce-plugins",
         "linux",
         "vst3-plugin"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "alltawd/score-backing-track",
-      "name": "score-backing-track",
-      "author": "AlltAWD",
-      "description": "VST3 plugin for MuseScore Studio 4: play the recording you're transcribing in sync with score playback (Linux, Windows)",
-      "kind": "plugin",
-      "license": "gpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/AlltAWD/score-backing-track",
-      "repo": "alltawd/score-backing-track",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 3,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-10-29T14:51:21Z",
-      "language": "C++",
-      "topics": [
-        "audio-plugin",
-        "juce",
-        "musescore",
-        "music",
-        "transcription",
-        "vst3"
       ],
       "files": [],
       "mentions": []
@@ -20654,20 +20677,20 @@
       "mentions": []
     },
     {
-      "id": "rickrossati/substance",
-      "name": "substance",
-      "author": "RickRossati",
-      "description": "SUBSTANCE, Hybrid Bass Engine. Bass plugin in VST3 and Standalone for Windows and Linux. Five sonic identities, tone learning, cabinet IR. Made by a bass player.",
-      "kind": "plugin",
-      "license": "noassertion",
+      "id": "tit-audio/tit-comp",
+      "name": "TIT-COMP",
+      "author": "TIT-Audio",
+      "description": "Free compressor plugin (VST3/AU): VCA, FET, optical, variable-mu, mu and digital modes, sidechain EQ, Color switch",
+      "kind": "effect",
+      "license": "agpl-3.0",
       "tags": [],
       "formats": [
         "vst3"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/RickRossati/substance",
-      "repo": "rickrossati/substance",
+      "url": "https://github.com/TIT-Audio/TIT-COMP",
+      "repo": "tit-audio/tit-comp",
       "image": null,
       "audio": null,
       "downloads": 0,
@@ -20677,110 +20700,17 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-09-27T16:03:46Z",
-      "language": null,
-      "topics": [
-        "audio",
-        "audio-plugin",
-        "bass",
-        "bass-amp",
-        "bass-guitar",
-        "cabinet-ir",
-        "dsp",
-        "juce",
-        "linux-audio",
-        "music-production",
-        "vst3",
-        "windows"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "odoare/supermoto",
-      "name": "SuperMoTo",
-      "author": "odoare",
-      "description": "Studio monitoring plugin: routing matrix, room correction (measurement, FIR design), subwoofer phase alignment, and Ambisonics decoding in one instance (VST3/AU/Standalone)",
-      "kind": "plugin",
-      "license": "agpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "au"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/odoare/SuperMoTo",
-      "repo": "odoare/supermoto",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 3,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-17T09:58:23Z",
+      "updated": "2026-11-26T20:43:35Z",
       "language": "C++",
       "topics": [
-        "acoustic-measurement",
-        "acoustic-measurements",
-        "ambisonics",
+        "au",
         "audio-plugin",
-        "audio-unit",
-        "convolution",
-        "cpp",
+        "compressor",
         "dsp",
-        "fir-filter",
-        "immersive-audio",
+        "free-plugin",
         "juce",
-        "loudspeaker-calibration",
-        "room-correction",
-        "studio-monitoring",
-        "subwoofer-alignment",
-        "subwoofer-integration"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "zeroday-labz/voice-changer",
-      "name": "voice-changer",
-      "author": "ZeroDay-Labz",
-      "description": "Realtime voice changer for Linux: natural pitch shifting, effects, presets and local AI voices, as a PipeWire microphone and a CLAP plugin",
-      "kind": "plugin",
-      "license": "mit",
-      "tags": [],
-      "formats": [
-        "clap"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/ZeroDay-Labz/voice-changer",
-      "repo": "zeroday-labz/voice-changer",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 3,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-18T21:39:19Z",
-      "language": "Rust",
-      "topics": [
-        "ai-voice",
-        "audio",
-        "clap-plugin",
-        "iced",
-        "linux",
-        "pipewire",
-        "rocm",
-        "rust",
-        "rvc",
-        "voice-changer"
+        "sidechain",
+        "vst3"
       ],
       "files": [],
       "mentions": []
@@ -20912,7 +20842,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T10:10:59Z",
+      "updated": "2026-11-30T15:57:12Z",
       "language": "C++",
       "topics": [
         "audio",
@@ -20973,6 +20903,57 @@
       "mentions": []
     },
     {
+      "id": "remiblaze/furnix",
+      "name": "Furnix",
+      "author": "remiblaze",
+      "description": "Free compressor plugin for macOS and Windows. macOS: AU, VST3, CLAP, AAX, Standalone (Apple Silicon native). Windows: VST3, CLAP, Standalone. Visual dynamics with clear gain-reduction metering.",
+      "kind": "effect",
+      "license": "noassertion",
+      "tags": [],
+      "formats": [
+        "vst3",
+        "clap",
+        "au",
+        "aax",
+        "vst"
+      ],
+      "systems": [],
+      "version": null,
+      "url": "https://github.com/remiblaze/Furnix",
+      "repo": "remiblaze/furnix",
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": 2,
+      "forks": null,
+      "source": "github",
+      "verified": false,
+      "archived": false,
+      "date": null,
+      "updated": "2026-10-02T11:00:35Z",
+      "language": null,
+      "topics": [
+        "aax-plugin",
+        "apple-silicon",
+        "au-plugin",
+        "audio-effect",
+        "audio-plugin",
+        "clap-plugin",
+        "compressor",
+        "dynamics",
+        "free-plugin",
+        "free-vst-plugins",
+        "macos",
+        "macos-plugin",
+        "mixing",
+        "mixing-and-mastering",
+        "mixing-tools",
+        "music-production"
+      ],
+      "files": [],
+      "mentions": []
+    },
+    {
       "id": "ncg777/nseqarpkeys",
       "name": "NSeqArpKeys",
       "author": "ncg777",
@@ -21016,20 +20997,20 @@
       "mentions": []
     },
     {
-      "id": "gravityworldcraft/tempo-locked-effect",
-      "name": "Tempo-Locked-Effect",
-      "author": "gravityworldcraft",
-      "description": "ShaperBox utilizes LFO curves to control volume and effects, improving the dynamic range of audio in your mixes. It operates as a VST3 plugin in FL Studio, promoting an organized and rhythmic sound design workflow",
-      "kind": "effect",
-      "license": null,
+      "id": "walissonrodrigo/solfeggioprocessor",
+      "name": "SolfeggioProcessor",
+      "author": "WalissonRodrigo",
+      "description": "Subliminal Solfeggio frequency processing plugin — blend healing tones into any audio, intelligently and imperceptibly.",
+      "kind": "plugin",
+      "license": "mit",
       "tags": [],
       "formats": [
         "vst3"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/gravityworldcraft/Tempo-Locked-Effect",
-      "repo": "gravityworldcraft/tempo-locked-effect",
+      "url": "https://github.com/WalissonRodrigo/SolfeggioProcessor",
+      "repo": "walissonrodrigo/solfeggioprocessor",
       "image": null,
       "audio": null,
       "downloads": 0,
@@ -21039,46 +21020,17 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T01:46:01Z",
+      "updated": "2026-02-22T02:14:02Z",
       "language": "C++",
       "topics": [
-        "mastering-plugins",
-        "shaperbox",
-        "vst3-plugin"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "dylanruddy/thestudiopiano",
-      "name": "TheStudioPiano",
-      "author": "dylanruddy",
-      "description": "This is a VST3 / AU Audio Plugin of an Upright Piano recorded in a professional recording studio, for macOS.",
-      "kind": "instrument",
-      "license": null,
-      "tags": [],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/dylanruddy/TheStudioPiano",
-      "repo": "dylanruddy/thestudiopiano",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 2,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-04-23T21:01:32Z",
-      "language": "C++",
-      "topics": [
-        "audio-plugin",
-        "juce",
-        "juce-framework",
+        "cpp17",
+        "healing",
+        "liberation",
+        "music-library",
+        "pain",
+        "relief",
+        "solfeggio",
+        "tuning",
         "vst3-plugin"
       ],
       "files": [],
@@ -21780,100 +21732,6 @@
       "mentions": []
     },
     {
-      "id": "remiblaze/furnix",
-      "name": "Furnix",
-      "author": "remiblaze",
-      "description": "Free compressor plugin for macOS and Windows. macOS: AU, VST3, CLAP, AAX, Standalone (Apple Silicon native). Windows: VST3, CLAP, Standalone. Visual dynamics with clear gain-reduction metering.",
-      "kind": "effect",
-      "license": "noassertion",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "clap",
-        "au",
-        "aax",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/remiblaze/Furnix",
-      "repo": "remiblaze/furnix",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 1,
-      "forks": null,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-10-02T11:00:35Z",
-      "language": null,
-      "topics": [
-        "aax-plugin",
-        "apple-silicon",
-        "au-plugin",
-        "audio-effect",
-        "audio-plugin",
-        "clap-plugin",
-        "compressor",
-        "dynamics",
-        "free-plugin",
-        "free-vst-plugins",
-        "macos",
-        "macos-plugin",
-        "mixing",
-        "mixing-and-mastering",
-        "mixing-tools",
-        "music-production"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "c-kick/hnl-vsts",
-      "name": "hnl-vsts",
-      "author": "c-kick",
-      "description": "Free (VST3, CLAP & Audio Unit) audio plugins by hnldesign/c_kick",
-      "kind": "plugin",
-      "license": "gpl-3.0",
-      "tags": [],
-      "formats": [
-        "vst3",
-        "clap",
-        "au",
-        "vst"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/c-kick/hnl-vsts",
-      "repo": "c-kick/hnl-vsts",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 1,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-11-28T00:17:21Z",
-      "language": "C++",
-      "topics": [
-        "audio-effects",
-        "audio-effects-plugin",
-        "audio-unit",
-        "clap",
-        "clap-plugin",
-        "music-production",
-        "vst",
-        "vst-plugin",
-        "vst3"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
       "id": "dedzet/lb-as-2d",
       "name": "LB-AS-2D",
       "author": "DedZet",
@@ -22054,7 +21912,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-26T15:00:01Z",
+      "updated": "2026-11-28T14:20:05Z",
       "language": "C++",
       "topics": [
         "au-plugin",
@@ -22407,46 +22265,6 @@
         "sound-effects",
         "sound-processing",
         "vst3",
-        "vst3-plugin"
-      ],
-      "files": [],
-      "mentions": []
-    },
-    {
-      "id": "walissonrodrigo/solfeggioprocessor",
-      "name": "SolfeggioProcessor",
-      "author": "WalissonRodrigo",
-      "description": "Subliminal Solfeggio frequency processing plugin — blend healing tones into any audio, intelligently and imperceptibly.",
-      "kind": "plugin",
-      "license": "mit",
-      "tags": [],
-      "formats": [
-        "vst3"
-      ],
-      "systems": [],
-      "version": null,
-      "url": "https://github.com/WalissonRodrigo/SolfeggioProcessor",
-      "repo": "walissonrodrigo/solfeggioprocessor",
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": 1,
-      "forks": 0,
-      "source": "github",
-      "verified": false,
-      "archived": false,
-      "date": null,
-      "updated": "2026-02-22T02:14:02Z",
-      "language": "C++",
-      "topics": [
-        "cpp17",
-        "healing",
-        "liberation",
-        "music-library",
-        "pain",
-        "relief",
-        "solfeggio",
-        "tuning",
         "vst3-plugin"
       ],
       "files": [],
@@ -22907,7 +22725,7 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-28T08:08:59Z",
+      "updated": "2026-11-28T22:51:43Z",
       "language": "C++",
       "topics": [
         "au-plugin",
@@ -23359,20 +23177,21 @@
       "mentions": []
     },
     {
-      "id": "chillermanu-sudo/rs-roarripper",
+      "id": "roarsound/rs-roarripper",
       "name": "RS-RoarRipper",
-      "author": "chillermanu-sudo",
+      "author": "Roarsound",
       "description": "Automatic Feedback-Suppressor PlugIn with static and flexible notches.",
       "kind": "plugin",
       "license": "agpl-3.0",
       "tags": [],
       "formats": [
-        "vst3"
+        "vst3",
+        "vst"
       ],
       "systems": [],
       "version": null,
-      "url": "https://github.com/chillermanu-sudo/RS-RoarRipper",
-      "repo": "chillermanu-sudo/rs-roarripper",
+      "url": "https://github.com/Roarsound/RS-RoarRipper",
+      "repo": "roarsound/rs-roarripper",
       "image": null,
       "audio": null,
       "downloads": 0,
@@ -23382,14 +23201,18 @@
       "verified": false,
       "archived": false,
       "date": null,
-      "updated": "2026-11-27T23:56:35Z",
+      "updated": "2026-11-29T21:05:57Z",
       "language": "C++",
       "topics": [
         "audio-plugin",
         "feedback-killer",
         "feedback-suppression",
+        "feedback-suppressor",
         "free-plugin",
         "no-latency",
+        "vst",
+        "vst-plugin",
+        "vst3",
         "vst3-plugin",
         "windows"
       ],
@@ -23795,12 +23618,6 @@
           "url": "https://blog.landr.com/best-guitar-plugins/",
           "date": "2026-01-30T20:41:03+00:00",
           "title": "The 14 Best Guitar Plugins in 2026 (Free and Paid)"
-        },
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
         }
       ]
     },
@@ -48085,6 +47902,83 @@
       "mentions": []
     },
     {
+      "id": "rochen-sound-collective/modular-collection",
+      "name": "Modular::Patterns",
+      "author": "Rochen Sound Collective",
+      "description": "A MIDI arpeggiator that separates a chord channel from a rhythmic pattern channel, so a chord progression's timing and voicing can be edited independently in the DAW's own MIDI clip editor. Bitwig-only for now.",
+      "kind": "generator",
+      "license": "gpl-3.0",
+      "tags": [
+        "Arpeggiator",
+        "Midi Effect",
+        "Chord",
+        "Midi"
+      ],
+      "formats": [
+        "vst3",
+        "clap"
+      ],
+      "systems": [
+        "mac",
+        "linux",
+        "win"
+      ],
+      "version": "0.1.0-beta.2",
+      "url": "https://github.com/rochen-sound-collective/modular_collection",
+      "repo": "rochen-sound-collective/modular_collection",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/rochen-sound-collective/modular-collection/modular-collection.jpg",
+      "audio": null,
+      "downloads": 72,
+      "stars": null,
+      "forks": null,
+      "source": "registry",
+      "verified": true,
+      "archived": false,
+      "date": "2022-11-24T23:16:09Z",
+      "updated": "2022-11-24T23:16:09Z",
+      "language": null,
+      "topics": [],
+      "files": [
+        {
+          "url": "https://github.com/rochen-sound-collective/modular_collection/releases/download/v0.1.0-beta.2/modular-collection-71107ef-macos-universal.zip",
+          "systems": [
+            "mac"
+          ],
+          "formats": [
+            "vst3",
+            "clap"
+          ],
+          "size": 2042255,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/rochen-sound-collective/modular_collection/releases/download/v0.1.0-beta.2/modular-collection-71107ef-ubuntu-18.04.zip",
+          "systems": [
+            "linux"
+          ],
+          "formats": [
+            "vst3",
+            "clap"
+          ],
+          "size": 1116391,
+          "type": "archive"
+        },
+        {
+          "url": "https://github.com/rochen-sound-collective/modular_collection/releases/download/v0.1.0-beta.2/modular-collection-71107ef-windows.zip",
+          "systems": [
+            "win"
+          ],
+          "formats": [
+            "vst3",
+            "clap"
+          ],
+          "size": 844265,
+          "type": "archive"
+        }
+      ],
+      "mentions": []
+    },
+    {
       "id": "anclark/cetonesynthlight",
       "name": "Cetone Synth Light",
       "author": "AnClark Liu",
@@ -53845,42 +53739,12 @@
           "type": "archive"
         }
       ],
-      "mentions": []
-    },
-    {
-      "id": "blog:landr:amp-hybrid-reverb-by-ableton",
-      "name": "Amp Hybrid Reverb by Ableton",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "effect",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
       "mentions": [
         {
           "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
         }
       ]
     },
@@ -53924,19 +53788,19 @@
       ]
     },
     {
-      "id": "blog:landr:amplitube-5-cs",
-      "name": "Amplitube 5 CS",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
+      "id": "blog:bedroomproducersblog:arpeggiators-and-snapshot-morphing",
+      "name": "arpeggiators and snapshot morphing",
+      "author": "Thump One 3",
+      "description": "A single note can now trigger arpeggios and repeats in Thump One 3, the latest version of Toybox Audio's free wavetable synth for macOS and Windows. We covered the original Thump One in 2023. Its two engines combine wavetables derived from analog kick drums with a Roland JP-8000-style supersaw layer, covering kicks, basses, and leads.",
+      "kind": "instrument",
       "license": null,
       "tags": [
-        "LANDR Blog"
+        "Bedroom Producers Blog"
       ],
       "formats": [],
       "systems": [],
       "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
+      "url": "https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/",
       "repo": null,
       "image": null,
       "audio": null,
@@ -53946,17 +53810,17 @@
       "source": "blog",
       "verified": false,
       "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
+      "date": "2026-11-29T18:47:50",
+      "updated": "2026-11-29T18:47:50",
       "language": null,
       "topics": [],
       "files": [],
       "mentions": [
         {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
+          "blog": "Bedroom Producers Blog",
+          "url": "https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/",
+          "date": "2026-11-29T18:47:50",
+          "title": "Thump One 3 adds arpeggiators and snapshot morphing to Toybox Audio's FREE synth"
         }
       ]
     },
@@ -53994,12 +53858,43 @@
           "url": "https://blog.landr.com/best-bass-plugins/",
           "date": "2026-02-09T21:38:55+00:00",
           "title": "The 14 Best Bass Plugins in 2026 (Free and Paid)"
-        },
+        }
+      ]
+    },
+    {
+      "id": "blog:landr:audified-u78-saturator",
+      "name": "Audified U78 Saturator",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
         {
           "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
         }
       ]
     },
@@ -54115,6 +54010,43 @@
           "url": "https://blog.landr.com/free-vst-plugins/",
           "date": "2024-06-20T15:50:11+00:00",
           "title": "Best Free VST Plugins: Effects, Instruments & Midi"
+        }
+      ]
+    },
+    {
+      "id": "blog:landr:baby-audio-taip",
+      "name": "Baby Audio TAIP",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
         }
       ]
     },
@@ -54243,6 +54175,43 @@
           "url": "https://blog.landr.com/free-vst-plugins-drums/",
           "date": "2023-01-02T19:54:31+00:00",
           "title": "15 Best Free Drum Kit VST Plugins for 2026"
+        }
+      ]
+    },
+    {
+      "id": "blog:landr:beatskillz-rekraft",
+      "name": "BeatSkillz Rekraft",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
         }
       ]
     },
@@ -54404,6 +54373,43 @@
           "url": "https://blog.landr.com/best-guitar-plugins/",
           "date": "2026-01-30T20:41:03+00:00",
           "title": "The 14 Best Guitar Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
+      "id": "blog:bedroomproducersblog:blueprint",
+      "name": "Blueprint",
+      "author": "Fracture Sounds",
+      "description": "Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble for Kontakt Player. The Blueprint series has already given us many excellent instruments, including Alt Woodwind Ensemble, Gentle Brass, and more. In fact, String Chords is the 29th addition to the Blueprint series. Blueprint instruments are compatible with the free Kontakt Player",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "Bedroom Producers Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-11-30T16:36:54",
+      "updated": "2026-11-30T16:36:54",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "Bedroom Producers Blog",
+          "url": "https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/",
+          "date": "2026-11-30T16:36:54",
+          "title": "Fracture Sounds releases Blueprint: String Chords, a FREE chamber strings ensemble for Kontakt Player"
         }
       ]
     },
@@ -54852,7 +54858,14 @@
           "type": "installer"
         }
       ],
-      "mentions": []
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
     },
     {
       "id": "chowdhury-dsp/chowkick",
@@ -55780,6 +55793,80 @@
       "mentions": []
     },
     {
+      "id": "blog:landr:eventide-crushstation",
+      "name": "Eventide CrushStation",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
+      "id": "blog:landr:fabfilter-saturn",
+      "name": "FabFilter Saturn",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
       "id": "blog:bedroomproducersblog:felted-piano",
       "name": "Felted Piano",
       "author": "Instruments.digital",
@@ -56021,43 +56108,6 @@
         }
       ],
       "mentions": []
-    },
-    {
-      "id": "blog:landr:guitar-rig-7-player",
-      "name": "Guitar Rig 7 Player",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
-        }
-      ]
     },
     {
       "id": "eulmour/handyosc",
@@ -56349,43 +56399,6 @@
       "mentions": []
     },
     {
-      "id": "blog:landr:ik-multimedia-amplitube-5-cs",
-      "name": "IK Multimedia AmpliTube 5 CS",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
-        }
-      ]
-    },
-    {
       "id": "blog:landr:ik-multimedia-amplitube-cs",
       "name": "IK Multimedia AmpliTube CS",
       "author": "LANDR Blog",
@@ -56493,6 +56506,43 @@
           "url": "https://blog.landr.com/best-bass-plugins/",
           "date": "2026-02-09T21:38:55+00:00",
           "title": "The 14 Best Bass Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
+      "id": "blog:landr:izotope-trash",
+      "name": "iZotope Trash",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
         }
       ]
     },
@@ -57107,6 +57157,43 @@
       ]
     },
     {
+      "id": "blog:landr:klanghelm-ivgi",
+      "name": "Klanghelm IVGI",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
       "id": "blog:landr:lalals",
       "name": "Lalals",
       "author": "LANDR Blog",
@@ -57214,43 +57301,6 @@
           "url": "https://blog.landr.com/best-bass-plugins/",
           "date": "2026-02-09T21:38:55+00:00",
           "title": "The 14 Best Bass Plugins in 2026 (Free and Paid)"
-        }
-      ]
-    },
-    {
-      "id": "blog:landr:landr-fx-electric",
-      "name": "LANDR FX Electric",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
         }
       ]
     },
@@ -57413,43 +57463,6 @@
       ]
     },
     {
-      "id": "blog:landr:logic-pro-s-amp-designer",
-      "name": "Logic Pro’s Amp Designer",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
-        }
-      ]
-    },
-    {
       "id": "blog:landr:love-fi-lite",
       "name": "Love-fi Lite",
       "author": "LANDR Blog",
@@ -57559,43 +57572,6 @@
           "url": "https://bedroomproducersblog.com/2026/11/26/bpb-microspace/",
           "date": "2026-11-26T19:56:52",
           "title": "BPB releases Microspace, a FREE convolution reverb plugin"
-        }
-      ]
-    },
-    {
-      "id": "blog:landr:mixbox-se",
-      "name": "MixBox SE",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
         }
       ]
     },
@@ -58317,12 +58293,6 @@
           "url": "https://blog.landr.com/best-guitar-plugins/",
           "date": "2026-01-30T20:41:03+00:00",
           "title": "The 14 Best Guitar Plugins in 2026 (Free and Paid)"
-        },
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
         }
       ]
     },
@@ -60174,6 +60144,43 @@
       "mentions": []
     },
     {
+      "id": "blog:landr:softube-saturation-knob",
+      "name": "Softube Saturation Knob",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
       "id": "blog:landr:sonarworks-voiceai",
       "name": "Sonarworks VoiceAI",
       "author": "LANDR Blog",
@@ -60343,6 +60350,43 @@
         }
       ],
       "mentions": []
+    },
+    {
+      "id": "blog:landr:soundtoys-decapitator",
+      "name": "Soundtoys Decapitator",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
     },
     {
       "id": "blog:landr:spectral-plugins-spacer",
@@ -60667,43 +60711,6 @@
       ]
     },
     {
-      "id": "blog:landr:strymon-iridium",
-      "name": "Strymon Iridium",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
-        }
-      ]
-    },
-    {
       "id": "blog:landr:sublab-xl",
       "name": "SubLab XL",
       "author": "LANDR Blog",
@@ -60914,6 +60921,43 @@
       ]
     },
     {
+      "id": "blog:landr:tbproaudio-gsatplus",
+      "name": "TBProAudio GSatPlus",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
       "id": "blog:landr:tdr-nova",
       "name": "TDR Nova",
       "author": "LANDR Blog",
@@ -60949,6 +60993,43 @@
           "url": "https://blog.landr.com/free-vst-plugins/",
           "date": "2024-06-20T15:50:11+00:00",
           "title": "Best Free VST Plugins: Effects, Instruments & Midi"
+        }
+      ]
+    },
+    {
+      "id": "blog:landr:techivation-t-saturator",
+      "name": "Techivation T-Saturator",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
         }
       ]
     },
@@ -61379,6 +61460,43 @@
       ]
     },
     {
+      "id": "blog:landr:u-he-satin",
+      "name": "U-he Satin",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
+    },
+    {
       "id": "blog:landr:u-he-zebralette",
       "name": "U-He Zebralette",
       "author": "LANDR Blog",
@@ -61414,43 +61532,6 @@
           "url": "https://blog.landr.com/best-free-vst-instruments-2022/",
           "date": "2023-01-24T16:44:12+00:00",
           "title": "The 10 Best Free VST Instruments to Get in 2026"
-        }
-      ]
-    },
-    {
-      "id": "blog:landr:uad-55-fender-tweed-deluxe",
-      "name": "UAD 55’ Fender Tweed Deluxe",
-      "author": "LANDR Blog",
-      "description": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved",
-      "kind": "plugin",
-      "license": null,
-      "tags": [
-        "LANDR Blog"
-      ],
-      "formats": [],
-      "systems": [],
-      "version": null,
-      "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-      "repo": null,
-      "image": null,
-      "audio": null,
-      "downloads": 0,
-      "stars": null,
-      "forks": null,
-      "source": "blog",
-      "verified": false,
-      "archived": false,
-      "date": "2024-07-19T19:35:01+00:00",
-      "updated": "2024-07-19T19:35:01+00:00",
-      "language": null,
-      "topics": [],
-      "files": [],
-      "mentions": [
-        {
-          "blog": "LANDR Blog",
-          "url": "https://blog.landr.com/best-amp-simulator-plugins-pedals-guitar/",
-          "date": "2024-07-19T19:35:01+00:00",
-          "title": "The 11 Best Amp Simulator Plugins and Pedals for Guitar Tested and Approved"
         }
       ]
     },
@@ -61878,6 +61959,43 @@
         }
       ],
       "mentions": []
+    },
+    {
+      "id": "blog:landr:voxengo-tube-amp",
+      "name": "Voxengo Tube Amp",
+      "author": "LANDR Blog",
+      "description": "The 15 Best Saturation Plugins in 2026 (Free and Paid)",
+      "kind": "plugin",
+      "license": null,
+      "tags": [
+        "LANDR Blog"
+      ],
+      "formats": [],
+      "systems": [],
+      "version": null,
+      "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+      "repo": null,
+      "image": null,
+      "audio": null,
+      "downloads": 0,
+      "stars": null,
+      "forks": null,
+      "source": "blog",
+      "verified": false,
+      "archived": false,
+      "date": "2026-01-19T22:00:03+00:00",
+      "updated": "2026-01-19T22:00:03+00:00",
+      "language": null,
+      "topics": [],
+      "files": [],
+      "mentions": [
+        {
+          "blog": "LANDR Blog",
+          "url": "https://blog.landr.com/best-saturation-vst-plugins/",
+          "date": "2026-01-19T22:00:03+00:00",
+          "title": "The 15 Best Saturation Plugins in 2026 (Free and Paid)"
+        }
+      ]
     },
     {
       "id": "sgossner/vsco-2-ce",
