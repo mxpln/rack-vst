@@ -325,6 +325,13 @@ function prose(plugin) {
   return `${plugin.name} ${plugin.description || ""}`.toLowerCase();
 }
 
+// Only use explicit license-bypass advertising, not generic words like "unlock".
+const LICENSE_BYPASS = /\b(?:key[\s_-]*gens?|licen[cs]e[\s_-]+cracks?|cracked[\s_-]+(?:vst3?|plugins?|bundles?)|activation[\s_-]+bypass)\b/i;
+
+function advertisesLicenseBypass(plugin) {
+  return [plugin.name, plugin.description].some((text) => LICENSE_BYPASS.test(text || ""));
+}
+
 function isBlockedRepo(plugin) {
   const blob = prose(plugin).replace(/daw[- ]compatible/g, "");
   if (/bridge/.test(plugin.name.toLowerCase())) return true;
@@ -798,7 +805,7 @@ export async function fetchCatalog({ token = "", log = () => {}, signal, userAge
         if (repo.private || repo.fork) continue;
         if (isListRepo(repo)) continue;
         const plugin = fromGithub(repo);
-        if (!plugin || !isDawPlugin(plugin)) continue;
+        if (!plugin || advertisesLicenseBypass(plugin) || !isDawPlugin(plugin)) continue;
         const matches = byRepo.get(plugin.id);
         if (matches?.length) {
           for (const existing of matches) attachGithub(existing, plugin);
