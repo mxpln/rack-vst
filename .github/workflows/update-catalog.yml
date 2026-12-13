@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: github-pages
@@ -16,25 +16,36 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'push'
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.revision.outputs.sha }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Pushes build the pushed commit; refreshes start from current main.
+          ref: ${{ github.event_name == 'push' && github.sha || 'refs/heads/main' }}
 
       - uses: actions/setup-node@v4
+        if: github.event_name != 'push'
         with:
           node-version: 22
 
       - name: Keep the previous catalog for comparison
+        if: github.event_name != 'push'
         run: cp catalog.json "$RUNNER_TEMP/catalog.prev.json"
 
       - name: Fetch the catalog
+        if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run fetch
 
       - name: Find new plugins
+        if: github.event_name != 'push'
         id: diff
         run: |
           node --input-type=module <<'JS' > "$RUNNER_TEMP/summary.txt"
@@ -61,17 +72,33 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalog.json
           git commit -m "chore: weekly catalog update" -m "$(cat "$RUNNER_TEMP/summary.txt")"
-          git push
+          git push origin HEAD:refs/heads/main
+
+      # A push with GITHUB_TOKEN will not trigger another workflow run.
+      - name: Select catalog revision
+        id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   build:
+    needs: update
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.update.outputs.sha }}
+          persist-credentials: false
+
+      - name: Verify the selected revision
+        env:
+          CATALOG_SHA: ${{ needs.update.outputs.sha }}
+        run: test "$(git rev-parse HEAD)" = "$CATALOG_SHA"
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - run: npm test
 
       - name: Build the site
         env:
