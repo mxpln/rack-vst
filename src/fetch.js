@@ -350,9 +350,27 @@ function isDawPlugin(plugin) {
   return hasDaw && saysPlugin;
 }
 
+// Confirmed non-audio results whose GitHub topics claimed DAW formats.
+// Match exact repository IDs; a similarly named repo is not evidence.
+const NON_AUDIO_GITHUB_REPOS = new Set([
+  "cemonline96/boris-fx-silhouette",
+  "clistone1987/x64dbg",
+  "debralabs/color-finale-2",
+  "kofi-studio2003/thinking-particles",
+  "priyajiang/chaos-scatter",
+  "qingbhatia/redgiant-knoll-light-factory",
+  "raymondhenderson04/videocopilot-element-3d",
+  "rlong2002/chaos-vray-6-for-revit",
+  "sdksmallquery1/chaos-vray-6-for-rhino",
+  "sea-warm02/videocopilot-optical-flares",
+  "shyamplus7185/videocopilot-heat-distortion",
+  "trivediahmet9309/videocopilot-saber",
+  "umeshc46/videocopilot-sure-target-2",
+]);
+
 function fromGithub(repo) {
   const repoName = repo.full_name?.toLowerCase();
-  if (!repoName) return null;
+  if (!repoName || NON_AUDIO_GITHUB_REPOS.has(repoName)) return null;
   return {
     id: repoName,
     name: cleanText(repo.name),
