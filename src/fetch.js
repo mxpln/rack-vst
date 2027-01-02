@@ -12,6 +12,8 @@
  * GitHub Action).
  */
 
+import { displayLicense, hasStuffedInstallTopics, inspectRepositories, inspectSource, validRepoKey } from "./github-trust.js";
+
 const BATCH_SIZE = 100;
 const STUDIORACK_URL =
   "https://open-audio-stack.github.io/open-audio-stack-registry/index.json";
@@ -83,8 +85,9 @@ function sleep(ms) {
   });
 }
 
-async function fetchJson(url, headers = {}) {
+async function fetchJson(url, headers = {}, options = {}) {
   const response = await fetch(url, {
+    ...options,
     signal: requestSignal(),
     headers: requestHeaders("application/json", headers),
   });
@@ -329,7 +332,7 @@ function prose(plugin) {
 const LICENSE_BYPASS = /\b(?:key[\s_-]*gens?|licen[cs]e[\s_-]+cracks?|cracked[\s_-]+(?:vst3?|plugins?|bundles?)|activation[\s_-]+bypass)\b/i;
 
 function advertisesLicenseBypass(plugin) {
-  return [plugin.name, plugin.description].some((text) => LICENSE_BYPASS.test(text || ""));
+  return [plugin.name, plugin.description, ...(plugin.topics || [])].some((text) => LICENSE_BYPASS.test(text || ""));
 }
 
 function isBlockedRepo(plugin) {
@@ -352,7 +355,7 @@ function isDawPlugin(plugin) {
 
 function fromGithub(repo) {
   const repoName = repo.full_name?.toLowerCase();
-  if (!repoName) return null;
+  if (!validRepoKey(repoName)) return null;
   return {
     id: repoName,
     name: cleanText(repo.name),
@@ -806,6 +809,10 @@ export async function fetchCatalog({ token = "", log = () => {}, signal, userAge
         if (isListRepo(repo)) continue;
         const plugin = fromGithub(repo);
         if (!plugin || advertisesLicenseBypass(plugin) || !isDawPlugin(plugin)) continue;
+        if (hasStuffedInstallTopics(repo.topics || [])) {
+          run.log(`holding GitHub discovery for topic review: ${plugin.id}`);
+          continue;
+        }
         const matches = byRepo.get(plugin.id);
         if (matches?.length) {
           for (const existing of matches) attachGithub(existing, plugin);
@@ -821,18 +828,42 @@ export async function fetchCatalog({ token = "", log = () => {}, signal, userAge
     }
   }
 
-  const taken = new Set(registryPlugins.map((plugin) => plugin.id));
+  const trustOptions = { request: fetchJson, token: run.token, log: run.log };
+  const registryCandidates = registryPlugins.filter(isDawPlugin);
+  const facts = await inspectRepositories([
+    ...registryCandidates.map(plugin => plugin.repo).filter(Boolean),
+    ...githubOnly.keys(),
+  ], trustOptions);
+  // Registry records are independently curated; validate their public GitHub
+  // link but do not require a GitHub license or source layout for those packages.
+  const availableRegistry = registryCandidates.filter(plugin => {
+    if (!plugin.repo || facts.get(plugin.repo)) return true;
+    run.log(`holding registry listing with unavailable GitHub repository: ${plugin.id}`);
+    return false;
+  });
+  const taken = new Set(availableRegistry.map((plugin) => plugin.id));
   const extras = [];
   for (const plugin of githubOnly.values()) {
+    const fact = facts.get(plugin.repo);
+    if (!fact) {
+      run.log(`holding unavailable GitHub discovery: ${plugin.id}`);
+      continue;
+    }
+    if (!await inspectSource(fact, trustOptions)) {
+      run.log(`holding GitHub discovery for source review: ${plugin.id}`);
+      continue;
+    }
+    plugin.license = displayLicense(plugin.license);
+    plugin.url = `https://github.com/${fact.key}`;
     if (taken.has(plugin.id)) plugin.id = `${plugin.id}#github`;
     extras.push(plugin);
   }
 
-  const blogPlugins = await collectBlogPlugins([...registryPlugins, ...extras], { previous, skipped });
+  const blogPlugins = await collectBlogPlugins([...availableRegistry, ...extras], { previous, skipped });
   run.log(`blog discoveries: ${blogPlugins.length}`);
   extras.push(...blogPlugins);
 
-  const merged = [...registryPlugins, ...extras].filter(isDawPlugin);
+  const merged = [...availableRegistry, ...extras].filter(isDawPlugin);
   const plugins = [];
   for (let offset = 0; offset < merged.length; offset += BATCH_SIZE) {
     plugins.push(...merged.slice(offset, offset + BATCH_SIZE).map(publicPlugin));

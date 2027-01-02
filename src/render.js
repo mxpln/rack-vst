@@ -164,7 +164,7 @@ export function statsHtml(catalog) {
 export function footerHtml(catalog) {
   const { blogs = [], pagesPerQuery, perPage, batchSize } = catalog.criteria;
   return esc(
-    `Built from the Open Audio Registry, GitHub, and ${blogs.join(", ")}. GitHub has no star minimum. ` +
+    `Built from the Open Audio Registry, GitHub, and ${blogs.join(", ")}. GitHub-only discoveries require a public repository and actual source files, without a star minimum. These checks are not a security audit. ` +
       `LV2-only projects and JUCE templates are left out. ${pagesPerQuery} pages of ${perPage} per topic, ` +
       `normalized in batches of ${batchSize}.`,
   );
@@ -233,7 +233,7 @@ export const DETAIL_PLACEHOLDER =
 export function detailHtml(plugin) {
   const fact = (label, value) => `<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`;
   const labels = plugin.tags?.length ? plugin.tags : plugin.topics || [];
-  const notes = [plugin.verified ? "Verified package" : "", plugin.archived ? "Archived repo" : "", plugin.language || ""].filter(Boolean);
+  const notes = [plugin.verified ? "Verified package" : "", plugin.source === "github" ? "Source discovery, not security-verified" : "", plugin.archived ? "Archived repo" : "", plugin.language || ""].filter(Boolean);
   const mentions = plugin.source === "blog" ? [] : plugin.mentions || [];
   const files = (plugin.files || []).slice(0, 6).map((file) => {
     const formats = file.formats?.length ? file.formats.map((format) => FORMAT_LABEL[format] || format) : ["File"];
@@ -256,7 +256,7 @@ export function detailHtml(plugin) {
     fact("Version", plugin.version || "—") +
     fact("Stars", plugin.stars == null ? "—" : compact(plugin.stars)) +
     fact("Downloads", plugin.downloads ? compact(plugin.downloads) : "—") +
-    fact("License", plugin.license || "—") +
+    fact("License", plugin.license || (plugin.source === "github" ? "Not specified" : "—")) +
     fact("Updated", when(plugin.updated || plugin.date)) +
     "</dl>" +
     (plugin.systems?.length
